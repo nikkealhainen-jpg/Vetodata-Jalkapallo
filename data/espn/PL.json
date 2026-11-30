@@ -20711,5 +20711,1160 @@
     false
    ]
   ]
+ },
+ "401878753": {
+  "id": "401878753",
+  "comp": "PL",
+  "date": "2026-11-29",
+  "home": "Arsenal",
+  "away": "Manchester City",
+  "hg": 2,
+  "ag": 2,
+  "round": "2026-27-english-premier-league",
+  "src": "espn",
+  "v": 3,
+  "fouls_h": 18,
+  "corners_h": 6,
+  "shots_h": 13,
+  "sot_h": 5,
+  "poss_h": 55.8,
+  "yellow_h": 4,
+  "red_h": 0,
+  "offsides_h": 3,
+  "saves_h": 4,
+  "fouls_a": 14,
+  "corners_a": 3,
+  "shots_a": 15,
+  "sot_a": 5,
+  "poss_a": 44.2,
+  "yellow_a": 4,
+  "red_a": 0,
+  "offsides_a": 0,
+  "saves_a": 4,
+  "cards": 8,
+  "card_events": [
+   [
+    "Riccardo Calafiori",
+    "home",
+    "yellow",
+    "12'"
+   ],
+   [
+    "Mikel Merino",
+    "home",
+    "yellow",
+    "13'"
+   ],
+   [
+    "Enzo Fernández",
+    "away",
+    "yellow",
+    "23'"
+   ],
+   [
+    "Iliman Ndiaye",
+    "away",
+    "yellow",
+    "39'"
+   ],
+   [
+    "Bruno Guimarães",
+    "home",
+    "yellow",
+    "45'+2'"
+   ],
+   [
+    "Gianluigi Donnarumma",
+    "away",
+    "yellow",
+    "89'"
+   ],
+   [
+    "Jurriën Timber",
+    "home",
+    "yellow",
+    "90'"
+   ],
+   [
+    "Marc Guéhi",
+    "away",
+    "yellow",
+    "90'+6'"
+   ]
+  ],
+  "cards_src": "events",
+  "staff_cards": 1,
+  "referee": null,
+  "shooters": [
+   [
+    "Erling Haaland",
+    "away",
+    4.0,
+    2.0,
+    "F",
+    true
+   ],
+   [
+    "Jurriën Timber",
+    "home",
+    3.0,
+    2.0,
+    "RB",
+    true
+   ],
+   [
+    "Kai Havertz",
+    "home",
+    3.0,
+    1.0,
+    "F",
+    true
+   ],
+   [
+    "Noni Madueke",
+    "home",
+    3.0,
+    1.0,
+    "AM-R",
+    true
+   ],
+   [
+    "Josko Gvardiol",
+    "away",
+    3.0,
+    0.0,
+    "LB",
+    true
+   ],
+   [
+    "Enzo Fernández",
+    "away",
+    3.0,
+    1.0,
+    "AM",
+    true
+   ],
+   [
+    "Viktor Gyökeres",
+    "home",
+    2.0,
+    0.0,
+    "SUB",
+    false
+   ],
+   [
+    "Elliot Anderson",
+    "away",
+    2.0,
+    0.0,
+    "LM",
+    true
+   ],
+   [
+    "Bruno Guimarães",
+    "home",
+    1.0,
+    1.0,
+    "RM",
+    true
+   ],
+   [
+    "Piero Hincapié",
+    "home",
+    1.0,
+    0.0,
+    "SUB",
+    false
+   ],
+   [
+    "Ayyoub Bouaddi",
+    "away",
+    1.0,
+    0.0,
+    "RM",
+    true
+   ],
+   [
+    "Jérémy Doku",
+    "away",
+    1.0,
+    1.0,
+    "AM-L",
+    true
+   ],
+   [
+    "Iliman Ndiaye",
+    "away",
+    1.0,
+    1.0,
+    "AM-R",
+    true
+   ]
+  ]
+ },
+ "401879224": {
+  "id": "401879224",
+  "comp": "PL",
+  "date": "2026-11-29",
+  "home": "Sunderland",
+  "away": "Tottenham Hotspur",
+  "hg": 0,
+  "ag": 2,
+  "round": "2026-27-english-premier-league",
+  "src": "espn",
+  "v": 3,
+  "fouls_h": 10,
+  "corners_h": 1,
+  "shots_h": 7,
+  "sot_h": 1,
+  "poss_h": 23.7,
+  "yellow_h": 2,
+  "red_h": 1,
+  "offsides_h": 0,
+  "saves_h": 2,
+  "fouls_a": 13,
+  "corners_a": 6,
+  "shots_a": 10,
+  "sot_a": 4,
+  "poss_a": 76.3,
+  "yellow_a": 2,
+  "red_a": 0,
+  "offsides_a": 3,
+  "saves_a": 1,
+  "cards": 5,
+  "card_events": [
+   [
+    "Thomas Meunier",
+    "home",
+    "red",
+    "12'"
+   ],
+   [
+    "Micky van de Ven",
+    "away",
+    "yellow",
+    "23'"
+   ],
+   [
+    "Rodrigo Bentancur",
+    "away",
+    "yellow",
+    "61'"
+   ],
+   [
+    "Enzo Le Fée",
+    "home",
+    "yellow",
+    "64'"
+   ],
+   [
+    "Trai Hume",
+    "home",
+    "yellow",
+    "66'"
+   ]
+  ],
+  "cards_src": "events",
+  "referee": null,
+  "shooters": [
+   [
+    "James Maddison",
+    "away",
+    3.0,
+    2.0,
+    "AM",
+    true
+   ],
+   [
+    "Enzo Le Fée",
+    "home",
+    1.0,
+    0.0,
+    "AM",
+    true
+   ],
+   [
+    "Noah Sadiki",
+    "home",
+    1.0,
+    0.0,
+    "LM",
+    true
+   ],
+   [
+    "Jules Ahoka",
+    "home",
+    1.0,
+    1.0,
+    "RM",
+    true
+   ],
+   [
+    "Wilson Isidor",
+    "home",
+    1.0,
+    0.0,
+    "F",
+    true
+   ],
+   [
+    "Chemsdine Talbi",
+    "home",
+    1.0,
+    0.0,
+    "AM-L",
+    true
+   ],
+   [
+    "Trai Hume",
+    "home",
+    1.0,
+    0.0,
+    "AM-R",
+    true
+   ],
+   [
+    "Chris Rigg",
+    "home",
+    1.0,
+    0.0,
+    "SUB",
+    false
+   ],
+   [
+    "Micky van de Ven",
+    "away",
+    1.0,
+    0.0,
+    "CD-L",
+    true
+   ],
+   [
+    "Jan Paul van Hecke",
+    "away",
+    1.0,
+    0.0,
+    "CD-R",
+    true
+   ],
+   [
+    "Rodrigo Bentancur",
+    "away",
+    1.0,
+    1.0,
+    "LM",
+    true
+   ],
+   [
+    "Sandro Tonali",
+    "away",
+    1.0,
+    1.0,
+    "RM",
+    true
+   ],
+   [
+    "Dominic Solanke",
+    "away",
+    1.0,
+    0.0,
+    "F",
+    true
+   ],
+   [
+    "Omar Marmoush",
+    "away",
+    1.0,
+    0.0,
+    "AM-L",
+    true
+   ],
+   [
+    "Mohammed Kudus",
+    "away",
+    1.0,
+    0.0,
+    "AM-R",
+    true
+   ]
+  ]
+ },
+ "401879228": {
+  "id": "401879228",
+  "comp": "PL",
+  "date": "2026-11-29",
+  "home": "Fulham",
+  "away": "AFC Bournemouth",
+  "hg": 1,
+  "ag": 2,
+  "round": "2026-27-english-premier-league",
+  "src": "espn",
+  "v": 3,
+  "fouls_h": 15,
+  "corners_h": 3,
+  "shots_h": 8,
+  "sot_h": 3,
+  "poss_h": 52.4,
+  "yellow_h": 2,
+  "red_h": 0,
+  "offsides_h": 4,
+  "saves_h": 4,
+  "fouls_a": 13,
+  "corners_a": 2,
+  "shots_a": 11,
+  "sot_a": 6,
+  "poss_a": 47.6,
+  "yellow_a": 3,
+  "red_a": 1,
+  "offsides_a": 4,
+  "saves_a": 2,
+  "cards": 7,
+  "card_events": [
+   [
+    "Tyler Adams",
+    "away",
+    "yellow",
+    "31'"
+   ],
+   [
+    "Shea Charles",
+    "home",
+    "yellow",
+    "38'"
+   ],
+   [
+    "Ryan Sessegnon",
+    "home",
+    "yellow",
+    "41'"
+   ],
+   [
+    "Junior Kroupi",
+    "away",
+    "yellow",
+    "52'"
+   ],
+   [
+    "Adrien Truffert",
+    "away",
+    "yellow",
+    "66'"
+   ],
+   [
+    "Justin Kluivert",
+    "away",
+    "yellow",
+    "80'"
+   ],
+   [
+    "Justin Kluivert",
+    "away",
+    "red",
+    "90'+6'"
+   ]
+  ],
+  "cards_src": "events",
+  "staff_cards": 1,
+  "referee": null,
+  "shooters": [
+   [
+    "Marcus Tavernier",
+    "away",
+    3.0,
+    2.0,
+    "AM-L",
+    true
+   ],
+   [
+    "Rayan",
+    "away",
+    3.0,
+    0.0,
+    "AM-R",
+    true
+   ],
+   [
+    "Josh King",
+    "home",
+    2.0,
+    1.0,
+    "AM",
+    true
+   ],
+   [
+    "Sander Berge",
+    "home",
+    2.0,
+    1.0,
+    "RM",
+    true
+   ],
+   [
+    "Rodrigo Muniz",
+    "home",
+    2.0,
+    1.0,
+    "F",
+    true
+   ],
+   [
+    "David Affengruber",
+    "home",
+    1.0,
+    0.0,
+    "CD-R",
+    true
+   ],
+   [
+    "Hugo Larsson",
+    "home",
+    1.0,
+    0.0,
+    "SUB",
+    false
+   ],
+   [
+    "António Silva",
+    "away",
+    1.0,
+    1.0,
+    "CD-L",
+    true
+   ],
+   [
+    "Junior Kroupi",
+    "away",
+    1.0,
+    1.0,
+    "AM",
+    true
+   ],
+   [
+    "Evanilson",
+    "away",
+    1.0,
+    0.0,
+    "F",
+    true
+   ],
+   [
+    "Alex Scott",
+    "away",
+    1.0,
+    1.0,
+    "SUB",
+    false
+   ],
+   [
+    "Justin Kluivert",
+    "away",
+    1.0,
+    1.0,
+    "SUB",
+    false
+   ]
+  ]
+ },
+ "401879229": {
+  "id": "401879229",
+  "comp": "PL",
+  "date": "2026-11-29",
+  "home": "Everton",
+  "away": "Liverpool",
+  "hg": 1,
+  "ag": 1,
+  "round": "2026-27-english-premier-league",
+  "src": "espn",
+  "v": 3,
+  "fouls_h": 13,
+  "corners_h": 5,
+  "shots_h": 14,
+  "sot_h": 4,
+  "poss_h": 36.1,
+  "yellow_h": 2,
+  "red_h": 0,
+  "offsides_h": 2,
+  "saves_h": 2,
+  "fouls_a": 8,
+  "corners_a": 9,
+  "shots_a": 21,
+  "sot_a": 3,
+  "poss_a": 63.9,
+  "yellow_a": 1,
+  "red_a": 0,
+  "offsides_a": 2,
+  "saves_a": 3,
+  "cards": 3,
+  "card_events": [
+   [
+    "Jack Grealish",
+    "home",
+    "yellow",
+    "70'"
+   ],
+   [
+    "Vitaliy Mykolenko",
+    "home",
+    "yellow",
+    "78'"
+   ],
+   [
+    "Trey Nyoni",
+    "away",
+    "yellow",
+    "88'"
+   ]
+  ],
+  "cards_src": "events",
+  "referee": null,
+  "shooters": [
+   [
+    "Florian Wirtz",
+    "away",
+    4.0,
+    2.0,
+    "AM",
+    true
+   ],
+   [
+    "Alexis Mac Allister",
+    "away",
+    4.0,
+    0.0,
+    "LM",
+    true
+   ],
+   [
+    "James Garner",
+    "home",
+    3.0,
+    1.0,
+    "LM",
+    true
+   ],
+   [
+    "Alexander Isak",
+    "away",
+    3.0,
+    0.0,
+    "F",
+    true
+   ],
+   [
+    "Kiernan Dewsbury-Hall",
+    "home",
+    2.0,
+    1.0,
+    "AM",
+    true
+   ],
+   [
+    "Thierno Barry",
+    "home",
+    2.0,
+    0.0,
+    "F",
+    true
+   ],
+   [
+    "Bradley Barcola",
+    "away",
+    2.0,
+    0.0,
+    "AM-L",
+    true
+   ],
+   [
+    "Rio Ngumoha",
+    "away",
+    2.0,
+    0.0,
+    "AM-R",
+    true
+   ],
+   [
+    "Jarrad Branthwaite",
+    "home",
+    1.0,
+    0.0,
+    "CD-L",
+    true
+   ],
+   [
+    "Vitaliy Mykolenko",
+    "home",
+    1.0,
+    0.0,
+    "LB",
+    true
+   ],
+   [
+    "Jake O'Brien",
+    "home",
+    1.0,
+    1.0,
+    "RB",
+    true
+   ],
+   [
+    "Hayden Hackney",
+    "home",
+    1.0,
+    0.0,
+    "RM",
+    true
+   ],
+   [
+    "Brennan Johnson",
+    "home",
+    1.0,
+    1.0,
+    "SUB",
+    false
+   ],
+   [
+    "Charly Alcaraz",
+    "home",
+    1.0,
+    0.0,
+    "SUB",
+    false
+   ],
+   [
+    "Harrison Armstrong",
+    "home",
+    1.0,
+    0.0,
+    "SUB",
+    false
+   ],
+   [
+    "Virgil van Dijk",
+    "away",
+    1.0,
+    0.0,
+    "CD-L",
+    true
+   ],
+   [
+    "Jérémy Jacquet",
+    "away",
+    1.0,
+    0.0,
+    "CD-R",
+    true
+   ],
+   [
+    "Jeremie Frimpong",
+    "away",
+    1.0,
+    0.0,
+    "RB",
+    true
+   ],
+   [
+    "Dominik Szoboszlai",
+    "away",
+    1.0,
+    1.0,
+    "RM",
+    true
+   ],
+   [
+    "Trey Nyoni",
+    "away",
+    1.0,
+    0.0,
+    "SUB",
+    false
+   ],
+   [
+    "Ronald Araujo",
+    "away",
+    1.0,
+    0.0,
+    "SUB",
+    false
+   ]
+  ]
+ },
+ "401879230": {
+  "id": "401879230",
+  "comp": "PL",
+  "date": "2026-11-29",
+  "home": "Crystal Palace",
+  "away": "Hull City",
+  "hg": 2,
+  "ag": 3,
+  "round": "2026-27-english-premier-league",
+  "src": "espn",
+  "v": 3,
+  "fouls_h": 9,
+  "corners_h": 5,
+  "shots_h": 9,
+  "sot_h": 4,
+  "poss_h": 67,
+  "yellow_h": 1,
+  "red_h": 0,
+  "offsides_h": 2,
+  "saves_h": 2,
+  "fouls_a": 11,
+  "corners_a": 5,
+  "shots_a": 11,
+  "sot_a": 5,
+  "poss_a": 33,
+  "yellow_a": 4,
+  "red_a": 0,
+  "offsides_a": 0,
+  "saves_a": 2,
+  "cards": 5,
+  "card_events": [
+   [
+    "Brooke Norton-Cuffy",
+    "away",
+    "yellow",
+    "33'"
+   ],
+   [
+    "Nobel Mendy",
+    "away",
+    "yellow",
+    "61'"
+   ],
+   [
+    "Sorba Thomas",
+    "away",
+    "yellow",
+    "63'"
+   ],
+   [
+    "John Egan",
+    "away",
+    "yellow",
+    "90'+1'"
+   ],
+   [
+    "Anan Khalaili",
+    "home",
+    "yellow",
+    "90'+2'"
+   ]
+  ],
+  "cards_src": "events",
+  "referee": null,
+  "shooters": [
+   [
+    "Jørgen Strand Larsen",
+    "home",
+    2.0,
+    1.0,
+    "F",
+    true
+   ],
+   [
+    "Dwight McNeil",
+    "home",
+    2.0,
+    0.0,
+    "AM-R",
+    true
+   ],
+   [
+    "Regan Slater",
+    "away",
+    2.0,
+    1.0,
+    "CM-L",
+    true
+   ],
+   [
+    "Sorba Thomas",
+    "away",
+    2.0,
+    1.0,
+    "LM",
+    true
+   ],
+   [
+    "Mohamed Belloumi",
+    "away",
+    2.0,
+    1.0,
+    "RM",
+    true
+   ],
+   [
+    "Axel Disasi",
+    "home",
+    1.0,
+    0.0,
+    "CD-R",
+    true
+   ],
+   [
+    "Adam Wharton",
+    "home",
+    1.0,
+    1.0,
+    "LM",
+    true
+   ],
+   [
+    "Evann Guessand",
+    "home",
+    1.0,
+    0.0,
+    "AM-L",
+    true
+   ],
+   [
+    "Zavier Gozo",
+    "home",
+    1.0,
+    1.0,
+    "SUB",
+    false
+   ],
+   [
+    "Darío Osorio",
+    "home",
+    1.0,
+    1.0,
+    "SUB",
+    false
+   ],
+   [
+    "John Egan",
+    "away",
+    1.0,
+    0.0,
+    "CD",
+    true
+   ],
+   [
+    "Elliot Stroud",
+    "away",
+    1.0,
+    1.0,
+    "LB",
+    true
+   ],
+   [
+    "Lucas Gourna-Douath",
+    "away",
+    1.0,
+    0.0,
+    "CM-R",
+    true
+   ],
+   [
+    "Oliver McBurnie",
+    "away",
+    1.0,
+    1.0,
+    "F",
+    true
+   ],
+   [
+    "Matt Crooks",
+    "away",
+    1.0,
+    0.0,
+    "SUB",
+    false
+   ]
+  ]
+ },
+ "401879231": {
+  "id": "401879231",
+  "comp": "PL",
+  "date": "2026-11-29",
+  "home": "Brighton & Hove Albion",
+  "away": "Newcastle United",
+  "hg": 0,
+  "ag": 1,
+  "round": "2026-27-english-premier-league",
+  "src": "espn",
+  "v": 3,
+  "fouls_h": 16,
+  "corners_h": 3,
+  "shots_h": 25,
+  "sot_h": 8,
+  "poss_h": 64.5,
+  "yellow_h": 3,
+  "red_h": 0,
+  "offsides_h": 1,
+  "saves_h": 1,
+  "fouls_a": 12,
+  "corners_a": 5,
+  "shots_a": 6,
+  "sot_a": 2,
+  "poss_a": 35.5,
+  "yellow_a": 4,
+  "red_a": 0,
+  "offsides_a": 4,
+  "saves_a": 8,
+  "cards": 7,
+  "card_events": [
+   [
+    "Lewis Miley",
+    "away",
+    "yellow",
+    "25'"
+   ],
+   [
+    "Olivier Boscagli",
+    "home",
+    "yellow",
+    "45'+2'"
+   ],
+   [
+    "Anthony Elanga",
+    "away",
+    "yellow",
+    "57'"
+   ],
+   [
+    "Pascal Struijk",
+    "home",
+    "yellow",
+    "60'"
+   ],
+   [
+    "Jacob Ramsey",
+    "away",
+    "yellow",
+    "60'"
+   ],
+   [
+    "Yoane Wissa",
+    "away",
+    "yellow",
+    "68'"
+   ],
+   [
+    "Charalambos Kostoulas",
+    "home",
+    "yellow",
+    "90'+1'"
+   ]
+  ],
+  "cards_src": "events",
+  "staff_cards": 1,
+  "referee": null,
+  "shooters": [
+   [
+    "Georginio Rutter",
+    "home",
+    6.0,
+    4.0,
+    "F",
+    true
+   ],
+   [
+    "Diego Gómez",
+    "home",
+    5.0,
+    1.0,
+    "AM-R",
+    true
+   ],
+   [
+    "Pascal Gross",
+    "home",
+    4.0,
+    1.0,
+    "RM",
+    true
+   ],
+   [
+    "Maxim De Cuyper",
+    "home",
+    3.0,
+    0.0,
+    "AM-L",
+    true
+   ],
+   [
+    "Luka Vuskovic",
+    "home",
+    2.0,
+    0.0,
+    "CD-R",
+    true
+   ],
+   [
+    "Yasin Ayari",
+    "home",
+    2.0,
+    1.0,
+    "AM",
+    true
+   ],
+   [
+    "Anthony Elanga",
+    "away",
+    2.0,
+    1.0,
+    "AM-R",
+    true
+   ],
+   [
+    "Michael Svoboda",
+    "home",
+    1.0,
+    0.0,
+    "CD-L",
+    true
+   ],
+   [
+    "Mats Wieffer",
+    "home",
+    1.0,
+    0.0,
+    "SUB",
+    false
+   ],
+   [
+    "Yankuba Minteh",
+    "home",
+    1.0,
+    1.0,
+    "SUB",
+    false
+   ],
+   [
+    "Lukás Hornícek",
+    "away",
+    1.0,
+    0.0,
+    "G",
+    true
+   ],
+   [
+    "Dan Burn",
+    "away",
+    1.0,
+    0.0,
+    "CD-L",
+    true
+   ],
+   [
+    "Jacob Ramsey",
+    "away",
+    1.0,
+    0.0,
+    "LM",
+    true
+   ],
+   [
+    "Harvey Barnes",
+    "away",
+    1.0,
+    1.0,
+    "AM-L",
+    true
+   ]
+  ]
  }
 }
