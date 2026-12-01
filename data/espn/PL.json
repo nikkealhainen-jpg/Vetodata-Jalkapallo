@@ -21866,5 +21866,166 @@
     true
    ]
   ]
+ },
+ "401879221": {
+  "id": "401879221",
+  "comp": "PL",
+  "date": "2026-12-01",
+  "home": "Coventry City",
+  "away": "Ipswich Town",
+  "hg": 2,
+  "ag": 0,
+  "round": "2026-27-english-premier-league",
+  "src": "espn",
+  "v": 3,
+  "fouls_h": 8,
+  "corners_h": 4,
+  "shots_h": 21,
+  "sot_h": 8,
+  "poss_h": 46.2,
+  "yellow_h": 0,
+  "red_h": 0,
+  "offsides_h": 2,
+  "saves_h": 2,
+  "fouls_a": 13,
+  "corners_a": 7,
+  "shots_a": 13,
+  "sot_a": 2,
+  "poss_a": 53.8,
+  "yellow_a": 2,
+  "red_a": 0,
+  "offsides_a": 2,
+  "saves_a": 6,
+  "cards": 2,
+  "card_events": [
+   [
+    "Fatawu Issahaku",
+    "away",
+    "yellow",
+    "57'"
+   ],
+   [
+    "Jack Clarke",
+    "away",
+    "yellow",
+    "78'"
+   ]
+  ],
+  "cards_src": "events",
+  "referee": null,
+  "shooters": [
+   [
+    "Brandon Thomas-Asante",
+    "home",
+    6.0,
+    3.0,
+    "F",
+    true
+   ],
+   [
+    "Julio Enciso",
+    "away",
+    5.0,
+    1.0,
+    "AM",
+    true
+   ],
+   [
+    "Fatawu Issahaku",
+    "away",
+    4.0,
+    0.0,
+    "AM-R",
+    true
+   ],
+   [
+    "Jack Rudoni",
+    "home",
+    3.0,
+    1.0,
+    "AM",
+    true
+   ],
+   [
+    "Victor Torp",
+    "home",
+    3.0,
+    1.0,
+    "RM",
+    true
+   ],
+   [
+    "Yann Gboho",
+    "home",
+    3.0,
+    1.0,
+    "AM-L",
+    true
+   ],
+   [
+    "Tatsuhiro Sakamoto",
+    "home",
+    2.0,
+    0.0,
+    "AM-R",
+    true
+   ],
+   [
+    "Dara O'Shea",
+    "away",
+    2.0,
+    1.0,
+    "CD-R",
+    true
+   ],
+   [
+    "Ethan Pinnock",
+    "home",
+    1.0,
+    1.0,
+    "CD-L",
+    true
+   ],
+   [
+    "Stephen Mfuni",
+    "home",
+    1.0,
+    0.0,
+    "LB",
+    true
+   ],
+   [
+    "Ephron Mason-Clark",
+    "home",
+    1.0,
+    1.0,
+    "SUB",
+    false
+   ],
+   [
+    "Gustavo Hamer",
+    "home",
+    1.0,
+    0.0,
+    "SUB",
+    false
+   ],
+   [
+    "Emersonn",
+    "away",
+    1.0,
+    0.0,
+    "F",
+    true
+   ],
+   [
+    "Zian Flemming",
+    "away",
+    1.0,
+    0.0,
+    "SUB",
+    false
+   ]
+  ]
  }
 }
