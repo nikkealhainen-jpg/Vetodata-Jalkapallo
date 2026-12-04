@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-03T21:29:40+00:00",
+ "updated_utc": "2026-12-04T05:25:12+00:00",
  "season": "2026/27 (ESPN, from 2026-07-01)",
  "by_comp": {
   "CL": {
@@ -51,20 +51,20 @@
    "sot_avg": 9.65
   },
   "PL": {
-   "n": 129,
-   "goals_avg": 2.76,
-   "over2.5": 0.488,
-   "over3.5": 0.318,
-   "btts": 0.504,
-   "cards_n": 129,
-   "cards_avg": 4.27,
-   "cards_u3.5": 0.38,
-   "cards_u4.5": 0.558,
-   "cards_u5.5": 0.721,
+   "n": 130,
+   "goals_avg": 2.75,
+   "over2.5": 0.485,
+   "over3.5": 0.315,
+   "btts": 0.508,
+   "cards_n": 130,
+   "cards_avg": 4.26,
+   "cards_u3.5": 0.385,
+   "cards_u4.5": 0.562,
+   "cards_u5.5": 0.723,
    "fouls_avg": 23.42,
-   "corners_avg": 9.61,
-   "shots_avg": 27.55,
-   "sot_avg": 8.72
+   "corners_avg": 9.58,
+   "shots_avg": 27.5,
+   "sot_avg": 8.69
   }
  },
  "referees": {
