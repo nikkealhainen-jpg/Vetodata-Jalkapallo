@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-06T03:11:09+00:00",
+ "updated_utc": "2026-12-06T13:47:21+00:00",
  "matches": [
   {
    "id": "401879212",
@@ -18,7 +18,7 @@
       "displayName": "DraftKings"
      },
      "drawOdds": {
-      "moneyLine": 240
+      "moneyLine": 225
      },
      "total": {
       "displayName": "Total",
@@ -30,7 +30,7 @@
        },
        "close": {
         "line": "o2.5",
-        "odds": "-105"
+        "odds": "+105"
        }
       },
       "under": {
@@ -40,7 +40,7 @@
        },
        "close": {
         "line": "u2.5",
-        "odds": "-120"
+        "odds": "-130"
        }
       }
      },
@@ -54,7 +54,7 @@
        },
        "close": {
         "line": "-0.5",
-        "odds": "+125"
+        "odds": "+115"
        }
       },
       "away": {
@@ -64,7 +64,7 @@
        },
        "close": {
         "line": "+0.5",
-        "odds": "-175"
+        "odds": "-160"
        }
       }
      },
@@ -76,7 +76,7 @@
         "odds": "+130"
        },
        "close": {
-        "odds": "+135"
+        "odds": "+125"
        }
       },
       "away": {
@@ -84,7 +84,7 @@
         "odds": "+200"
        },
        "close": {
-        "odds": "+205"
+        "odds": "+235"
        }
       },
       "draw": {
@@ -92,11 +92,11 @@
         "odds": "+245"
        },
        "close": {
-        "odds": "+240"
+        "odds": "+225"
        }
       }
      },
-     "details": "EVE +135"
+     "details": "EVE +125"
     }
    ],
    "round": "2026-27-english-premier-league"
@@ -129,7 +129,7 @@
        },
        "close": {
         "line": "o2.5",
-        "odds": "-110"
+        "odds": "+105"
        }
       },
       "under": {
@@ -139,7 +139,7 @@
        },
        "close": {
         "line": "u2.5",
-        "odds": "-110"
+        "odds": "-130"
        }
       }
      },
@@ -153,7 +153,7 @@
        },
        "close": {
         "line": "-0.5",
-        "odds": "-140"
+        "odds": "-145"
        }
       },
       "away": {
@@ -163,7 +163,7 @@
        },
        "close": {
         "line": "+0.5",
-        "odds": "+100"
+        "odds": "+105"
        }
       }
      },
@@ -175,7 +175,7 @@
         "odds": "-110"
        },
        "close": {
-        "odds": "-130"
+        "odds": "-135"
        }
       },
       "away": {
@@ -183,7 +183,7 @@
         "odds": "+280"
        },
        "close": {
-        "odds": "+370"
+        "odds": "+400"
        }
       },
       "draw": {
@@ -195,7 +195,7 @@
        }
       }
      },
-     "details": "NEW -130"
+     "details": "NEW -135"
     }
    ],
    "round": "2026-27-english-premier-league"
@@ -216,7 +216,7 @@
       "priority": 1
      },
      "drawOdds": {
-      "moneyLine": 255
+      "moneyLine": 250
      },
      "total": {
       "displayName": "Total",
@@ -238,7 +238,7 @@
        },
        "close": {
         "line": "u2.5",
-        "odds": "-110"
+        "odds": "-105"
        }
       }
      },
@@ -274,7 +274,7 @@
         "odds": "+245"
        },
        "close": {
-        "odds": "+295"
+        "odds": "+310"
        }
       },
       "away": {
@@ -282,7 +282,7 @@
         "odds": "+105"
        },
        "close": {
-        "odds": "-105"
+        "odds": "-110"
        }
       },
       "draw": {
@@ -290,11 +290,11 @@
         "odds": "+260"
        },
        "close": {
-        "odds": "+255"
+        "odds": "+250"
        }
       }
      },
-     "details": "ARS -105"
+     "details": "ARS -110"
     }
    ],
    "round": "2026-27-english-premier-league"
@@ -352,7 +352,7 @@
        },
        "close": {
         "line": "+0.5",
-        "odds": "-185"
+        "odds": "-190"
        }
       },
       "away": {
@@ -362,7 +362,7 @@
        },
        "close": {
         "line": "-0.5",
-        "odds": "+130"
+        "odds": "+135"
        }
       }
      },
@@ -550,7 +550,7 @@
        },
        "close": {
         "line": "-0.5",
-        "odds": "+135"
+        "odds": "+140"
        }
       },
       "away": {
@@ -560,7 +560,7 @@
        },
        "close": {
         "line": "+0.5",
-        "odds": "-195"
+        "odds": "-200"
        }
       }
      },
@@ -613,7 +613,7 @@
       "priority": 1
      },
      "drawOdds": {
-      "moneyLine": 360
+      "moneyLine": 380
      },
      "total": {
       "displayName": "Total",
@@ -625,7 +625,7 @@
        },
        "close": {
         "line": "o3.5",
-        "odds": "+115"
+        "odds": "+110"
        }
       },
       "under": {
@@ -635,7 +635,7 @@
        },
        "close": {
         "line": "u3.5",
-        "odds": "-140"
+        "odds": "-135"
        }
       }
      },
@@ -649,7 +649,7 @@
        },
        "close": {
         "line": "-1.5",
-        "odds": "+140"
+        "odds": "+115"
        }
       },
       "away": {
@@ -659,7 +659,7 @@
        },
        "close": {
         "line": "+1.5",
-        "odds": "-195"
+        "odds": "-160"
        }
       }
      },
@@ -671,7 +671,7 @@
         "odds": "-175"
        },
        "close": {
-        "odds": "-175"
+        "odds": "-205"
        }
       },
       "away": {
@@ -679,7 +679,7 @@
         "odds": "+390"
        },
        "close": {
-        "odds": "+425"
+        "odds": "+500"
        }
       },
       "draw": {
@@ -687,11 +687,11 @@
         "odds": "+340"
        },
        "close": {
-        "odds": "+360"
+        "odds": "+380"
        }
       }
      },
-     "details": "ROMA -175"
+     "details": "ROMA -205"
     }
    ],
    "round": "league-phase"
@@ -811,7 +811,7 @@
       "priority": 1
      },
      "drawOdds": {
-      "moneyLine": 350
+      "moneyLine": 340
      },
      "total": {
       "displayName": "Total",
@@ -823,7 +823,7 @@
        },
        "close": {
         "line": "o3.5",
-        "odds": "-165"
+        "odds": "-160"
        }
       },
       "under": {
@@ -847,7 +847,7 @@
        },
        "close": {
         "line": "-0.5",
-        "odds": "-120"
+        "odds": "-110"
        }
       },
       "away": {
@@ -857,7 +857,7 @@
        },
        "close": {
         "line": "+0.5",
-        "odds": "-115"
+        "odds": "-125"
        }
       }
      },
@@ -869,7 +869,7 @@
         "odds": "-130"
        },
        "close": {
-        "odds": "-110"
+        "odds": "+100"
        }
       },
       "away": {
@@ -877,7 +877,7 @@
         "odds": "+250"
        },
        "close": {
-        "odds": "+230"
+        "odds": "+210"
        }
       },
       "draw": {
@@ -885,11 +885,11 @@
         "odds": "+350"
        },
        "close": {
-        "odds": "+350"
+        "odds": "+340"
        }
       }
      },
-     "details": "BAR -110"
+     "details": "BAR +100"
     }
    ],
    "round": "league-phase"
@@ -910,7 +910,7 @@
       "priority": 1
      },
      "drawOdds": {
-      "moneyLine": 800
+      "moneyLine": 750
      },
      "total": {
       "displayName": "Total",
@@ -956,7 +956,7 @@
        },
        "close": {
         "line": "+2.5",
-        "odds": "-130"
+        "odds": "-135"
        }
       }
      },
@@ -984,7 +984,7 @@
         "odds": "+750"
        },
        "close": {
-        "odds": "+800"
+        "odds": "+750"
        }
       }
      },
@@ -1021,7 +1021,7 @@
        },
        "close": {
         "line": "o3.5",
-        "odds": "-115"
+        "odds": "-120"
        }
       },
       "under": {
@@ -1703,7 +1703,7 @@
       "priority": 1
      },
      "drawOdds": {
-      "moneyLine": 285
+      "moneyLine": 290
      },
      "total": {
       "displayName": "Total",
@@ -1739,7 +1739,7 @@
        },
        "close": {
         "line": "-0.5",
-        "odds": "+110"
+        "odds": "+120"
        }
       },
       "away": {
@@ -1749,7 +1749,7 @@
        },
        "close": {
         "line": "+0.5",
-        "odds": "-165"
+        "odds": "-170"
        }
       }
      },
@@ -1761,7 +1761,7 @@
         "odds": "+125"
        },
        "close": {
-        "odds": "+125"
+        "odds": "+130"
        }
       },
       "away": {
@@ -1769,7 +1769,7 @@
         "odds": "+175"
        },
        "close": {
-        "odds": "+180"
+        "odds": "+175"
        }
       },
       "draw": {
@@ -1777,11 +1777,11 @@
         "odds": "+280"
        },
        "close": {
-        "odds": "+285"
+        "odds": "+290"
        }
       }
      },
-     "details": "RCL +125"
+     "details": "RCL +130"
     }
    ],
    "round": "league-phase"
