@@ -16923,8 +16923,8 @@
   "v": 3,
   "fouls_h": 16,
   "corners_h": 5,
-  "shots_h": 10,
-  "sot_h": 2,
+  "shots_h": 9,
+  "sot_h": 1,
   "poss_h": 52.9,
   "yellow_h": 4,
   "red_h": 0,
@@ -16938,7 +16938,7 @@
   "yellow_a": 1,
   "red_a": 1,
   "offsides_a": 4,
-  "saves_a": 1,
+  "saves_a": 2,
   "cards": 7,
   "card_events": [
    [
@@ -16948,7 +16948,7 @@
     "15'"
    ],
    [
-    "Yannick Agnero",
+    "Yannick",
     "home",
     "yellow",
     "58'"
@@ -16993,7 +16993,7 @@
     "away",
     4.0,
     1.0,
-    "LM",
+    "CM-L",
     true
    ],
    [
@@ -17001,7 +17001,7 @@
     "away",
     3.0,
     1.0,
-    "F",
+    "CF-L",
     true
    ],
    [
@@ -17013,14 +17013,6 @@
     true
    ],
    [
-    "Yannick Agnero",
-    "home",
-    2.0,
-    1.0,
-    "F",
-    true
-   ],
-   [
     "Toon Raemaekers",
     "away",
     2.0,
@@ -17029,19 +17021,19 @@
     true
    ],
    [
+    "Daniel Arzani",
+    "away",
+    2.0,
+    2.0,
+    "LM",
+    true
+   ],
+   [
     "Matús Bero",
     "away",
     2.0,
     2.0,
     "RM",
-    true
-   ],
-   [
-    "Daniel Arzani",
-    "away",
-    2.0,
-    2.0,
-    "LF",
     true
    ],
    [
@@ -17058,6 +17050,14 @@
     1.0,
     0.0,
     "RM",
+    true
+   ],
+   [
+    "Yannick",
+    "home",
+    1.0,
+    0.0,
+    "F",
     true
    ],
    [
@@ -17105,7 +17105,7 @@
     "away",
     1.0,
     0.0,
-    "CM",
+    "CM-R",
     true
    ],
    [
@@ -17113,7 +17113,7 @@
     "away",
     1.0,
     1.0,
-    "RF",
+    "CF-R",
     true
    ],
    [
@@ -17691,8 +17691,8 @@
   "fouls_h": 12,
   "corners_h": 11,
   "shots_h": 27,
-  "sot_h": 8,
-  "poss_h": 67.3,
+  "sot_h": 7,
+  "poss_h": 67.2,
   "yellow_h": 2,
   "red_h": 0,
   "offsides_h": 3,
@@ -17701,7 +17701,7 @@
   "corners_a": 2,
   "shots_a": 9,
   "sot_a": 4,
-  "poss_a": 32.7,
+  "poss_a": 32.8,
   "yellow_a": 3,
   "red_a": 0,
   "offsides_a": 3,
@@ -17746,7 +17746,7 @@
     "Takefusa Kubo",
     "home",
     4.0,
-    2.0,
+    1.0,
     "AM-R",
     true
    ],
