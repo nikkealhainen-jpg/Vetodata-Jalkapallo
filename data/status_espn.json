@@ -1,17 +1,17 @@
 {
- "run_utc": "2026-12-10T19:57:23+00:00",
+ "run_utc": "2026-12-11T11:32:00+00:00",
  "mode": "daily",
- "calls": 91,
+ "calls": 83,
  "errors": [],
  "notes": [
   {
    "CL": 108,
-   "EL": 99,
-   "UECL": 82,
+   "EL": 108,
+   "UECL": 90,
    "PL": 140
   },
   {
-   "upcoming": 26
+   "upcoming": 10
   }
  ]
 }

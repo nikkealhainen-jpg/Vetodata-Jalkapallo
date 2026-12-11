@@ -12880,6 +12880,744 @@
    ]
   ]
  },
+ "401915628": {
+  "id": "401915628",
+  "comp": "UECL",
+  "date": "2026-12-10",
+  "home": "Mjällby AIF",
+  "away": "Pafos",
+  "hg": 0,
+  "ag": 1,
+  "round": "league-phase",
+  "src": "espn",
+  "v": 3,
+  "fouls_h": 16,
+  "corners_h": 5,
+  "shots_h": 17,
+  "sot_h": 2,
+  "poss_h": 59.5,
+  "yellow_h": 2,
+  "red_h": 0,
+  "offsides_h": 1,
+  "saves_h": 1,
+  "fouls_a": 15,
+  "corners_a": 6,
+  "shots_a": 15,
+  "sot_a": 2,
+  "poss_a": 40.5,
+  "yellow_a": 5,
+  "red_a": 0,
+  "offsides_a": 1,
+  "saves_a": 2,
+  "cards": 7,
+  "card_events": [
+   [
+    "David Luiz",
+    "away",
+    "yellow",
+    "9'"
+   ],
+   [
+    "Jeppe Kjaer Jensen",
+    "home",
+    "yellow",
+    "30'"
+   ],
+   [
+    "Alexandre Brito",
+    "away",
+    "yellow",
+    "50'"
+   ],
+   [
+    "Martin Agnarsson",
+    "home",
+    "yellow",
+    "57'"
+   ],
+   [
+    "Gabriel Teixeira",
+    "away",
+    "yellow",
+    "75'"
+   ],
+   [
+    "David Goldar",
+    "away",
+    "yellow",
+    "86'"
+   ],
+   [
+    "Radoslaw Majecki",
+    "away",
+    "yellow",
+    "90'+1'"
+   ]
+  ],
+  "cards_src": "events",
+  "referee": null,
+  "shooters": [
+   [
+    "Jeppe Kjaer Jensen",
+    "home",
+    4.0,
+    1.0,
+    "CF-R",
+    true
+   ],
+   [
+    "Gabriel Teixeira",
+    "away",
+    4.0,
+    0.0,
+    "AM-L",
+    true
+   ],
+   [
+    "Tom Pettersson",
+    "home",
+    3.0,
+    0.0,
+    "CD-L",
+    true
+   ],
+   [
+    "Jacob Bergstrom",
+    "home",
+    3.0,
+    0.0,
+    "SUB",
+    false
+   ],
+   [
+    "João Correia",
+    "away",
+    3.0,
+    0.0,
+    "AM-R",
+    true
+   ],
+   [
+    "Villiam Granath",
+    "home",
+    2.0,
+    0.0,
+    "RB",
+    true
+   ],
+   [
+    "Anderson Silva",
+    "away",
+    2.0,
+    1.0,
+    "AM",
+    true
+   ],
+   [
+    "Lelê",
+    "away",
+    2.0,
+    1.0,
+    "F",
+    true
+   ],
+   [
+    "Axel Norén",
+    "home",
+    1.0,
+    0.0,
+    "CD",
+    true
+   ],
+   [
+    "Viktor Gustafson",
+    "home",
+    1.0,
+    0.0,
+    "CM-L",
+    true
+   ],
+   [
+    "Mads Enggård",
+    "home",
+    1.0,
+    0.0,
+    "CM-R",
+    true
+   ],
+   [
+    "Ali Youssef",
+    "home",
+    1.0,
+    0.0,
+    "CF-L",
+    true
+   ],
+   [
+    "Max Nielsen",
+    "home",
+    1.0,
+    1.0,
+    "SUB",
+    false
+   ],
+   [
+    "David Luiz",
+    "away",
+    1.0,
+    0.0,
+    "CD-L",
+    true
+   ],
+   [
+    "Ken Sema",
+    "away",
+    1.0,
+    0.0,
+    "LB",
+    true
+   ],
+   [
+    "David Goldar",
+    "away",
+    1.0,
+    0.0,
+    "RB",
+    true
+   ],
+   [
+    "Pêpê",
+    "away",
+    1.0,
+    0.0,
+    "LM",
+    true
+   ]
+  ]
+ },
+ "401915629": {
+  "id": "401915629",
+  "comp": "UECL",
+  "date": "2026-12-10",
+  "home": "Egnatia",
+  "away": "Kauno Zalgiris",
+  "hg": 3,
+  "ag": 1,
+  "round": "league-phase",
+  "src": "espn",
+  "v": 3,
+  "fouls_h": 14,
+  "corners_h": 5,
+  "shots_h": 15,
+  "sot_h": 4,
+  "poss_h": 64.7,
+  "yellow_h": 3,
+  "red_h": 0,
+  "offsides_h": 3,
+  "saves_h": 2,
+  "fouls_a": 11,
+  "corners_a": 4,
+  "shots_a": 7,
+  "sot_a": 3,
+  "poss_a": 35.3,
+  "yellow_a": 2,
+  "red_a": 1,
+  "offsides_a": 3,
+  "saves_a": 2,
+  "cards": 6,
+  "card_events": [
+   [
+    "Lirim Kastrati",
+    "away",
+    "red",
+    "7'"
+   ],
+   [
+    "Altin Kryeziu",
+    "home",
+    "yellow",
+    "30'"
+   ],
+   [
+    "Aldayr Hernández",
+    "away",
+    "yellow",
+    "45'"
+   ],
+   [
+    "Daniel Claude Junior Adjessa",
+    "home",
+    "yellow",
+    "57'"
+   ],
+   [
+    "Guillem Jaime",
+    "home",
+    "yellow",
+    "63'"
+   ],
+   [
+    "Anthony Kalik",
+    "away",
+    "yellow",
+    "63'"
+   ]
+  ],
+  "cards_src": "events",
+  "referee": null,
+  "shooters": [
+   [
+    "Daniel Claude Junior Adjessa",
+    "home",
+    4.0,
+    2.0,
+    "CF-R",
+    true
+   ],
+   [
+    "Alessandro Albanese",
+    "home",
+    3.0,
+    0.0,
+    "AM",
+    true
+   ],
+   [
+    "Andrey Yago",
+    "home",
+    2.0,
+    1.0,
+    "LB",
+    true
+   ],
+   [
+    "Anthony Kalik",
+    "away",
+    2.0,
+    0.0,
+    "CM-R",
+    true
+   ],
+   [
+    "Gabriel Debeljuh",
+    "away",
+    2.0,
+    2.0,
+    "F",
+    true
+   ],
+   [
+    "Geralb Smajli",
+    "home",
+    1.0,
+    1.0,
+    null,
+    false
+   ],
+   [
+    "Enea Bitri",
+    "home",
+    1.0,
+    0.0,
+    "CD-R",
+    true
+   ],
+   [
+    "Guillem Jaime",
+    "home",
+    1.0,
+    0.0,
+    "RB",
+    true
+   ],
+   [
+    "Ildi Gruda",
+    "home",
+    1.0,
+    0.0,
+    "M",
+    true
+   ],
+   [
+    "Fernando Medeiros",
+    "home",
+    1.0,
+    0.0,
+    "LM",
+    true
+   ],
+   [
+    "Altin Kryeziu",
+    "home",
+    1.0,
+    0.0,
+    "RM",
+    true
+   ],
+   [
+    "Motiejus Burba",
+    "away",
+    1.0,
+    0.0,
+    "LM",
+    true
+   ],
+   [
+    "Renan Oliveira",
+    "away",
+    1.0,
+    1.0,
+    "SUB",
+    false
+   ],
+   [
+    "Vėjas Pocius",
+    "away",
+    1.0,
+    0.0,
+    "SUB",
+    false
+   ]
+  ]
+ },
+ "401915630": {
+  "id": "401915630",
+  "comp": "UECL",
+  "date": "2026-12-10",
+  "home": "Sint-Truidense",
+  "away": "Ajax Amsterdam",
+  "hg": 2,
+  "ag": 0,
+  "round": "league-phase",
+  "src": "espn",
+  "v": 3,
+  "fouls_h": 8,
+  "corners_h": 2,
+  "shots_h": 15,
+  "sot_h": 6,
+  "poss_h": 42.2,
+  "yellow_h": 3,
+  "red_h": 0,
+  "offsides_h": 0,
+  "saves_h": 4,
+  "fouls_a": 13,
+  "corners_a": 2,
+  "shots_a": 15,
+  "sot_a": 4,
+  "poss_a": 57.8,
+  "yellow_a": 3,
+  "red_a": 0,
+  "offsides_a": 2,
+  "saves_a": 4,
+  "cards": 6,
+  "card_events": [
+   [
+    "Ilias Sebaoui",
+    "home",
+    "yellow",
+    "27'"
+   ],
+   [
+    "Robert-Jan Vanwesemael",
+    "home",
+    "yellow",
+    "40'"
+   ],
+   [
+    "Davy Klaassen",
+    "away",
+    "yellow",
+    "54'"
+   ],
+   [
+    "Abdellah Ouazane",
+    "away",
+    "yellow",
+    "65'"
+   ],
+   [
+    "Joederik Pupe",
+    "home",
+    "yellow",
+    "90'+3'"
+   ],
+   [
+    "Anton Gaaei",
+    "away",
+    "yellow",
+    "90'+4'"
+   ]
+  ],
+  "cards_src": "events",
+  "referee": null,
+  "shooters": [
+   [
+    "Samed Bazdar",
+    "home",
+    6.0,
+    2.0,
+    "F",
+    true
+   ],
+   [
+    "Ilias Sebaoui",
+    "home",
+    3.0,
+    0.0,
+    "AM-L",
+    true
+   ],
+   [
+    "Davy Klaassen",
+    "away",
+    3.0,
+    0.0,
+    "RM",
+    true
+   ],
+   [
+    "Tolu Arokodare",
+    "away",
+    3.0,
+    0.0,
+    "F",
+    true
+   ],
+   [
+    "Joederik Pupe",
+    "home",
+    2.0,
+    1.0,
+    "LB",
+    true
+   ],
+   [
+    "Shion Shinkawa",
+    "home",
+    2.0,
+    1.0,
+    "AM",
+    true
+   ],
+   [
+    "Anton Gaaei",
+    "away",
+    2.0,
+    0.0,
+    "RB",
+    true
+   ],
+   [
+    "Julian Brandt",
+    "away",
+    2.0,
+    1.0,
+    "AM",
+    true
+   ],
+   [
+    "Abdellah Ouazane",
+    "away",
+    2.0,
+    1.0,
+    "AM-L",
+    true
+   ],
+   [
+    "Oliver Edvardsen",
+    "away",
+    2.0,
+    1.0,
+    "SUB",
+    false
+   ],
+   [
+    "Nelson Ishiwatari",
+    "home",
+    1.0,
+    1.0,
+    "LM",
+    true
+   ],
+   [
+    "Nathanaël Mbuku",
+    "home",
+    1.0,
+    1.0,
+    "AM-R",
+    true
+   ],
+   [
+    "Rayane Bounida",
+    "away",
+    1.0,
+    1.0,
+    "SUB",
+    false
+   ]
+  ]
+ },
+ "401915732": {
+  "id": "401915732",
+  "comp": "UECL",
+  "date": "2026-12-10",
+  "home": "Brighton & Hove Albion",
+  "away": "AS Monaco",
+  "hg": 2,
+  "ag": 2,
+  "round": "league-phase",
+  "src": "espn",
+  "v": 3,
+  "fouls_h": 14,
+  "corners_h": 5,
+  "shots_h": 18,
+  "sot_h": 7,
+  "poss_h": 60.8,
+  "yellow_h": 1,
+  "red_h": 0,
+  "offsides_h": 1,
+  "saves_h": 1,
+  "fouls_a": 5,
+  "corners_a": 2,
+  "shots_a": 6,
+  "sot_a": 2,
+  "poss_a": 39.2,
+  "yellow_a": 1,
+  "red_a": 0,
+  "offsides_a": 2,
+  "saves_a": 5,
+  "cards": 2,
+  "card_events": [
+   [
+    "Olivier Boscagli",
+    "home",
+    "yellow",
+    "67'"
+   ],
+   [
+    "Mamadou Coulibaly",
+    "away",
+    "yellow",
+    "90'+4'"
+   ]
+  ],
+  "cards_src": "events",
+  "referee": null,
+  "shooters": [
+   [
+    "Yasin Ayari",
+    "home",
+    4.0,
+    3.0,
+    "AM-R",
+    true
+   ],
+   [
+    "Edan Diop",
+    "away",
+    3.0,
+    2.0,
+    "SUB",
+    false
+   ],
+   [
+    "Pascal Gross",
+    "home",
+    2.0,
+    0.0,
+    "LM",
+    true
+   ],
+   [
+    "Chema Andrés",
+    "home",
+    2.0,
+    0.0,
+    "RM",
+    true
+   ],
+   [
+    "Georginio Rutter",
+    "home",
+    2.0,
+    1.0,
+    "F",
+    true
+   ],
+   [
+    "Ibrahim Osman",
+    "home",
+    2.0,
+    2.0,
+    "AM-L",
+    true
+   ],
+   [
+    "Diego Gómez",
+    "home",
+    2.0,
+    0.0,
+    "SUB",
+    false
+   ],
+   [
+    "Luka Vuskovic",
+    "home",
+    1.0,
+    0.0,
+    "CD-R",
+    true
+   ],
+   [
+    "Jack Hinshelwood",
+    "home",
+    1.0,
+    0.0,
+    "AM",
+    true
+   ],
+   [
+    "Maxim De Cuyper",
+    "home",
+    1.0,
+    1.0,
+    "SUB",
+    false
+   ],
+   [
+    "Charalambos Kostoulas",
+    "home",
+    1.0,
+    0.0,
+    "SUB",
+    false
+   ],
+   [
+    "Eric Dier",
+    "away",
+    1.0,
+    0.0,
+    "CD",
+    true
+   ],
+   [
+    "Folarin Balogun",
+    "away",
+    1.0,
+    0.0,
+    "F",
+    true
+   ],
+   [
+    "Matthis Abline",
+    "away",
+    1.0,
+    0.0,
+    "CF-L",
+    true
+   ]
+  ]
+ },
  "401915733": {
   "id": "401915733",
   "comp": "UECL",
@@ -13752,6 +14490,728 @@
    ],
    [
     "Teles",
+    "away",
+    1.0,
+    0.0,
+    "SUB",
+    false
+   ]
+  ]
+ },
+ "401915792": {
+  "id": "401915792",
+  "comp": "UECL",
+  "date": "2026-12-10",
+  "home": "Hajduk Split",
+  "away": "FC Nordsjælland",
+  "hg": 0,
+  "ag": 4,
+  "round": "league-phase",
+  "src": "espn",
+  "v": 3,
+  "fouls_h": 12,
+  "corners_h": 1,
+  "shots_h": 5,
+  "sot_h": 0,
+  "poss_h": 37.5,
+  "yellow_h": 2,
+  "red_h": 1,
+  "offsides_h": 1,
+  "saves_h": 3,
+  "fouls_a": 9,
+  "corners_a": 3,
+  "shots_a": 11,
+  "sot_a": 6,
+  "poss_a": 62.5,
+  "yellow_a": 2,
+  "red_a": 0,
+  "offsides_a": 2,
+  "saves_a": 0,
+  "cards": 6,
+  "card_events": [
+   [
+    "Dennis Hadzikadunic",
+    "home",
+    "yellow",
+    "15'"
+   ],
+   [
+    "Noah Markmann",
+    "away",
+    "yellow",
+    "24'"
+   ],
+   [
+    "Ibrahim Adel",
+    "away",
+    "yellow",
+    "29'"
+   ],
+   [
+    "Michele Sego",
+    "home",
+    "yellow",
+    "45'+1'"
+   ],
+   [
+    "Dennis Hadzikadunic",
+    "home",
+    "red",
+    "45'+2'"
+   ],
+   [
+    "Dario Maresic",
+    "home",
+    "yellow",
+    "45'+3'"
+   ]
+  ],
+  "cards_src": "events",
+  "referee": null,
+  "shooters": [
+   [
+    "Peter Ankersen",
+    "away",
+    3.0,
+    1.0,
+    "RM",
+    true
+   ],
+   [
+    "Dali",
+    "home",
+    2.0,
+    0.0,
+    "AM",
+    true
+   ],
+   [
+    "Mark Brink Christensen",
+    "away",
+    2.0,
+    2.0,
+    "CM-L",
+    true
+   ],
+   [
+    "Ibrahim Adel",
+    "away",
+    2.0,
+    1.0,
+    "AM",
+    true
+   ],
+   [
+    "Runar Norheim",
+    "away",
+    2.0,
+    1.0,
+    "CF-R",
+    true
+   ],
+   [
+    "Simun Hrgovic",
+    "home",
+    1.0,
+    0.0,
+    "LB",
+    true
+   ],
+   [
+    "Abdoulie Sanyang",
+    "home",
+    1.0,
+    0.0,
+    "AM-R",
+    true
+   ],
+   [
+    "Carlos Martín",
+    "home",
+    1.0,
+    0.0,
+    "SUB",
+    false
+   ],
+   [
+    "Victor Nelsson",
+    "away",
+    1.0,
+    0.0,
+    "CD",
+    true
+   ],
+   [
+    "Hjalte Boe Rasmussen",
+    "away",
+    1.0,
+    1.0,
+    "CF-L",
+    true
+   ]
+  ]
+ },
+ "401915793": {
+  "id": "401915793",
+  "comp": "UECL",
+  "date": "2026-12-10",
+  "home": "Heart of Midlothian",
+  "away": "Borac Banja Luka",
+  "hg": 1,
+  "ag": 0,
+  "round": "league-phase",
+  "src": "espn",
+  "v": 3,
+  "fouls_h": 12,
+  "corners_h": 7,
+  "shots_h": 19,
+  "sot_h": 6,
+  "poss_h": 58.5,
+  "yellow_h": 3,
+  "red_h": 0,
+  "offsides_h": 3,
+  "saves_h": 4,
+  "fouls_a": 12,
+  "corners_a": 3,
+  "shots_a": 15,
+  "sot_a": 4,
+  "poss_a": 41.5,
+  "yellow_a": 2,
+  "red_a": 0,
+  "offsides_a": 0,
+  "saves_a": 4,
+  "cards": 5,
+  "card_events": [
+   [
+    "Bart Meijers",
+    "away",
+    "yellow",
+    "42'"
+   ],
+   [
+    "Joshua McPake",
+    "home",
+    "yellow",
+    "42'"
+   ],
+   [
+    "David Vukovic",
+    "away",
+    "yellow",
+    "72'"
+   ],
+   [
+    "Stuart Findlay",
+    "home",
+    "yellow",
+    "78'"
+   ],
+   [
+    "Oisin McEntee",
+    "home",
+    "yellow",
+    "88'"
+   ]
+  ],
+  "cards_src": "events",
+  "referee": null,
+  "shooters": [
+   [
+    "Milos Jojic",
+    "away",
+    4.0,
+    1.0,
+    "CM-L",
+    true
+   ],
+   [
+    "Cláudio Braga",
+    "home",
+    3.0,
+    0.0,
+    "CF-R",
+    true
+   ],
+   [
+    "Oisin McEntee",
+    "home",
+    3.0,
+    1.0,
+    "SUB",
+    false
+   ],
+   [
+    "Sandi Ogrinec",
+    "away",
+    3.0,
+    1.0,
+    "SUB",
+    false
+   ],
+   [
+    "Christian Borchgrevink",
+    "home",
+    2.0,
+    1.0,
+    "LB",
+    true
+   ],
+   [
+    "Pierre Landry Kabore",
+    "home",
+    2.0,
+    1.0,
+    "CF-L",
+    true
+   ],
+   [
+    "Severin Sabri Guendouz",
+    "home",
+    2.0,
+    1.0,
+    "SUB",
+    false
+   ],
+   [
+    "David Vukovic",
+    "away",
+    2.0,
+    2.0,
+    "LM",
+    true
+   ],
+   [
+    "Ante Roguljic",
+    "away",
+    2.0,
+    0.0,
+    "RM",
+    true
+   ],
+   [
+    "Stuart Findlay",
+    "home",
+    1.0,
+    0.0,
+    "CD-L",
+    true
+   ],
+   [
+    "Jordi Altena",
+    "home",
+    1.0,
+    0.0,
+    "RB",
+    true
+   ],
+   [
+    "Laurent Mendy",
+    "home",
+    1.0,
+    1.0,
+    "CM-L",
+    true
+   ],
+   [
+    "Joshua McPake",
+    "home",
+    1.0,
+    1.0,
+    "LM",
+    true
+   ],
+   [
+    "Sabah Kerjota",
+    "home",
+    1.0,
+    0.0,
+    "RM",
+    true
+   ],
+   [
+    "Jerome Williams",
+    "home",
+    1.0,
+    0.0,
+    "SUB",
+    false
+   ],
+   [
+    "Rogers Mato",
+    "home",
+    1.0,
+    0.0,
+    "SUB",
+    false
+   ],
+   [
+    "Erik Riđan",
+    "away",
+    1.0,
+    0.0,
+    "LB",
+    true
+   ],
+   [
+    "Amer Hiros",
+    "away",
+    1.0,
+    0.0,
+    "CM-R",
+    true
+   ],
+   [
+    "Matej Deket",
+    "away",
+    1.0,
+    0.0,
+    "F",
+    true
+   ],
+   [
+    "Omar Sijaric",
+    "away",
+    1.0,
+    0.0,
+    "SUB",
+    false
+   ]
+  ]
+ },
+ "401915794": {
+  "id": "401915794",
+  "comp": "UECL",
+  "date": "2026-12-10",
+  "home": "FC Thun",
+  "away": "KAA Gent",
+  "hg": 2,
+  "ag": 3,
+  "round": "league-phase",
+  "src": "espn",
+  "v": 3,
+  "fouls_h": 13,
+  "corners_h": 4,
+  "shots_h": 14,
+  "sot_h": 4,
+  "poss_h": 49.9,
+  "yellow_h": 0,
+  "red_h": 0,
+  "offsides_h": 3,
+  "saves_h": 7,
+  "fouls_a": 11,
+  "corners_a": 3,
+  "shots_a": 21,
+  "sot_a": 10,
+  "poss_a": 50.1,
+  "yellow_a": 1,
+  "red_a": 0,
+  "offsides_a": 0,
+  "saves_a": 2,
+  "cards": 1,
+  "card_events": [
+   [
+    "Siebe van der Heyden",
+    "away",
+    "yellow",
+    "16'"
+   ]
+  ],
+  "cards_src": "events",
+  "referee": null,
+  "shooters": [
+   [
+    "Momodou Sonko",
+    "away",
+    6.0,
+    2.0,
+    "AM-L",
+    true
+   ],
+   [
+    "Ibrahima Cisse",
+    "away",
+    5.0,
+    3.0,
+    "F",
+    true
+   ],
+   [
+    "Riccardo Braschi",
+    "home",
+    4.0,
+    1.0,
+    "SUB",
+    false
+   ],
+   [
+    "Nils Reichmuth",
+    "home",
+    3.0,
+    3.0,
+    "RM",
+    true
+   ],
+   [
+    "Brighton Labeau",
+    "home",
+    3.0,
+    0.0,
+    "CF-R",
+    true
+   ],
+   [
+    "Tiago Araújo",
+    "away",
+    2.0,
+    2.0,
+    "LB",
+    true
+   ],
+   [
+    "Mathias Delorge-Knieper",
+    "away",
+    2.0,
+    1.0,
+    "LM",
+    true
+   ],
+   [
+    "Leo Da Silva Lopes",
+    "away",
+    2.0,
+    0.0,
+    "RM",
+    true
+   ],
+   [
+    "Hyllarion Goore",
+    "away",
+    2.0,
+    0.0,
+    "AM-R",
+    true
+   ],
+   [
+    "Marco Bürki",
+    "home",
+    1.0,
+    0.0,
+    "CD-L",
+    true
+   ],
+   [
+    "Nicolas Bürgy",
+    "home",
+    1.0,
+    0.0,
+    "CD-R",
+    true
+   ],
+   [
+    "Justin Roth",
+    "home",
+    1.0,
+    0.0,
+    "CM-R",
+    true
+   ],
+   [
+    "Olivier Mambwa",
+    "home",
+    1.0,
+    0.0,
+    "SUB",
+    false
+   ],
+   [
+    "Siebe van der Heyden",
+    "away",
+    1.0,
+    1.0,
+    "CD-L",
+    true
+   ],
+   [
+    "Abdelkahar Kadri",
+    "away",
+    1.0,
+    1.0,
+    "AM",
+    true
+   ]
+  ]
+ },
+ "401915795": {
+  "id": "401915795",
+  "comp": "UECL",
+  "date": "2026-12-10",
+  "home": "AGF",
+  "away": "FC Twente",
+  "hg": 1,
+  "ag": 0,
+  "round": "league-phase",
+  "src": "espn",
+  "v": 3,
+  "fouls_h": 13,
+  "corners_h": 3,
+  "shots_h": 8,
+  "sot_h": 2,
+  "poss_h": 39.6,
+  "yellow_h": 3,
+  "red_h": 0,
+  "offsides_h": 0,
+  "saves_h": 6,
+  "fouls_a": 12,
+  "corners_a": 5,
+  "shots_a": 19,
+  "sot_a": 6,
+  "poss_a": 60.4,
+  "yellow_a": 2,
+  "red_a": 0,
+  "offsides_a": 0,
+  "saves_a": 1,
+  "cards": 5,
+  "card_events": [
+   [
+    "Robin Pröpper",
+    "away",
+    "yellow",
+    "7'"
+   ],
+   [
+    "Eric Kahl",
+    "home",
+    "yellow",
+    "50'"
+   ],
+   [
+    "James Bogere",
+    "home",
+    "yellow",
+    "59'"
+   ],
+   [
+    "Daniel Grétarsson",
+    "home",
+    "yellow",
+    "90'"
+   ],
+   [
+    "Michal Rosiak",
+    "away",
+    "yellow",
+    "90'+1'"
+   ]
+  ],
+  "cards_src": "events",
+  "referee": null,
+  "shooters": [
+   [
+    "Daouda Weidmann",
+    "away",
+    6.0,
+    1.0,
+    "LM",
+    true
+   ],
+   [
+    "Younes Taha",
+    "away",
+    4.0,
+    2.0,
+    "AM",
+    true
+   ],
+   [
+    "Sondre Ørjasaeter",
+    "away",
+    3.0,
+    1.0,
+    "AM-L",
+    true
+   ],
+   [
+    "Gift Links",
+    "home",
+    2.0,
+    0.0,
+    "LB",
+    true
+   ],
+   [
+    "Robin Pröpper",
+    "away",
+    2.0,
+    0.0,
+    "CD-L",
+    true
+   ],
+   [
+    "Daan Rots",
+    "away",
+    2.0,
+    1.0,
+    "AM-R",
+    true
+   ],
+   [
+    "Luka Callo",
+    "home",
+    1.0,
+    0.0,
+    "CD-R",
+    true
+   ],
+   [
+    "Kristian Malt Arnstad",
+    "home",
+    1.0,
+    1.0,
+    "CM-L",
+    true
+   ],
+   [
+    "James Bogere",
+    "home",
+    1.0,
+    0.0,
+    "CF-L",
+    true
+   ],
+   [
+    "Tobias Bech",
+    "home",
+    1.0,
+    0.0,
+    "CF-R",
+    true
+   ],
+   [
+    "Stefen Tchamche",
+    "home",
+    1.0,
+    0.0,
+    "SUB",
+    false
+   ],
+   [
+    "Frederik Emmery",
+    "home",
+    1.0,
+    1.0,
+    "SUB",
+    false
+   ],
+   [
+    "Lucas Vennegoor Of Hesselink",
+    "away",
+    1.0,
+    1.0,
+    "F",
+    true
+   ],
+   [
+    "Kristian Hlynsson",
     "away",
     1.0,
     0.0,
