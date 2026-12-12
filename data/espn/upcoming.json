@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-11T21:09:22+00:00",
+ "updated_utc": "2026-12-12T11:49:38+00:00",
  "matches": [
   {
    "id": "401879206",
@@ -76,7 +76,7 @@
         "odds": "+150"
        },
        "close": {
-        "odds": "+215"
+        "odds": "+220"
        }
       },
       "away": {
@@ -117,7 +117,7 @@
       "priority": 1
      },
      "drawOdds": {
-      "moneyLine": 260
+      "moneyLine": 255
      },
      "total": {
       "displayName": "Total",
@@ -129,7 +129,7 @@
        },
        "close": {
         "line": "o2.5",
-        "odds": "-135"
+        "odds": "-160"
        }
       },
       "under": {
@@ -139,7 +139,7 @@
        },
        "close": {
         "line": "u2.5",
-        "odds": "+110"
+        "odds": "+130"
        }
       }
      },
@@ -191,7 +191,7 @@
         "odds": "+255"
        },
        "close": {
-        "odds": "+260"
+        "odds": "+255"
        }
       }
      },
@@ -228,7 +228,7 @@
        },
        "close": {
         "line": "o2.5",
-        "odds": "-130"
+        "odds": "-145"
        }
       },
       "under": {
@@ -238,7 +238,7 @@
        },
        "close": {
         "line": "u2.5",
-        "odds": "+105"
+        "odds": "+120"
        }
       }
      },
@@ -274,7 +274,7 @@
         "odds": "-150"
        },
        "close": {
-        "odds": "-105"
+        "odds": "+100"
        }
       },
       "away": {
@@ -282,7 +282,7 @@
         "odds": "+360"
        },
        "close": {
-        "odds": "+270"
+        "odds": "+260"
        }
       },
       "draw": {
@@ -294,7 +294,7 @@
        }
       }
      },
-     "details": "LIV -105"
+     "details": "LIV +100"
     }
    ],
    "round": "2026-27-english-premier-league"
@@ -315,7 +315,7 @@
       "priority": 1
      },
      "drawOdds": {
-      "moneyLine": 350
+      "moneyLine": 330
      },
      "total": {
       "displayName": "Total",
@@ -327,7 +327,7 @@
        },
        "close": {
         "line": "o3.5",
-        "odds": "+110"
+        "odds": "+120"
        }
       },
       "under": {
@@ -337,7 +337,7 @@
        },
        "close": {
         "line": "u3.5",
-        "odds": "-135"
+        "odds": "-150"
        }
       }
      },
@@ -351,7 +351,7 @@
        },
        "close": {
         "line": "-0.5",
-        "odds": "-175"
+        "odds": "-165"
        }
       },
       "away": {
@@ -361,7 +361,7 @@
        },
        "close": {
         "line": "+0.5",
-        "odds": "+125"
+        "odds": "+115"
        }
       }
      },
@@ -373,7 +373,7 @@
         "odds": "-200"
        },
        "close": {
-        "odds": "-165"
+        "odds": "-150"
        }
       },
       "away": {
@@ -381,7 +381,7 @@
         "odds": "+425"
        },
        "close": {
-        "odds": "+390"
+        "odds": "+360"
        }
       },
       "draw": {
@@ -389,11 +389,11 @@
         "odds": "+370"
        },
        "close": {
-        "odds": "+350"
+        "odds": "+330"
        }
       }
      },
-     "details": "MNC -165"
+     "details": "MNC -150"
     }
    ],
    "round": "2026-27-english-premier-league"
@@ -911,7 +911,7 @@
       "displayName": "DraftKings"
      },
      "drawOdds": {
-      "moneyLine": 285
+      "moneyLine": 270
      },
      "total": {
       "displayName": "Total",
@@ -947,7 +947,7 @@
        },
        "close": {
         "line": "+0.5",
-        "odds": "+105"
+        "odds": "+100"
        }
       },
       "away": {
@@ -957,7 +957,7 @@
        },
        "close": {
         "line": "-0.5",
-        "odds": "-145"
+        "odds": "-135"
        }
       }
      },
@@ -969,7 +969,7 @@
         "odds": "+400"
        },
        "close": {
-        "odds": "+360"
+        "odds": "+350"
        }
       },
       "away": {
@@ -977,7 +977,7 @@
         "odds": "-170"
        },
        "close": {
-        "odds": "-135"
+        "odds": "-125"
        }
       },
       "draw": {
@@ -985,11 +985,11 @@
         "odds": "+310"
        },
        "close": {
-        "odds": "+285"
+        "odds": "+270"
        }
       }
      },
-     "details": "TOT -135"
+     "details": "TOT -125"
     }
    ],
    "round": "2026-27-english-premier-league"
