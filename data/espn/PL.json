@@ -27176,5 +27176,212 @@
     true
    ]
   ]
+ },
+ "401879205": {
+  "id": "401879205",
+  "comp": "PL",
+  "date": "2026-12-14",
+  "home": "Hull City",
+  "away": "Tottenham Hotspur",
+  "hg": 2,
+  "ag": 0,
+  "round": "2026-27-english-premier-league",
+  "src": "espn",
+  "v": 3,
+  "fouls_h": 14,
+  "corners_h": 5,
+  "shots_h": 11,
+  "sot_h": 5,
+  "poss_h": 20.4,
+  "yellow_h": 4,
+  "red_h": 0,
+  "offsides_h": 2,
+  "saves_h": 5,
+  "fouls_a": 9,
+  "corners_a": 12,
+  "shots_a": 21,
+  "sot_a": 6,
+  "poss_a": 79.6,
+  "yellow_a": 3,
+  "red_a": 0,
+  "offsides_a": 0,
+  "saves_a": 5,
+  "cards": 7,
+  "card_events": [
+   [
+    "Matt Crooks",
+    "home",
+    "yellow",
+    "12'"
+   ],
+   [
+    "Oliver McBurnie",
+    "home",
+    "yellow",
+    "21'"
+   ],
+   [
+    "John Egan",
+    "home",
+    "yellow",
+    "31'"
+   ],
+   [
+    "Ryan Giles",
+    "home",
+    "yellow",
+    "51'"
+   ],
+   [
+    "Marcos Senesi",
+    "away",
+    "yellow",
+    "54'"
+   ],
+   [
+    "Rodrigo Bentancur",
+    "away",
+    "yellow",
+    "90'+1'"
+   ],
+   [
+    "Pedro Porro",
+    "away",
+    "yellow",
+    "90'+7'"
+   ]
+  ],
+  "cards_src": "events",
+  "referee": null,
+  "shooters": [
+   [
+    "Oliver McBurnie",
+    "home",
+    4.0,
+    1.0,
+    "CF-R",
+    true
+   ],
+   [
+    "Pedro Porro",
+    "away",
+    3.0,
+    1.0,
+    "RB",
+    true
+   ],
+   [
+    "James Maddison",
+    "away",
+    3.0,
+    0.0,
+    "AM",
+    true
+   ],
+   [
+    "Mohammed Kudus",
+    "away",
+    3.0,
+    1.0,
+    "AM-R",
+    true
+   ],
+   [
+    "Mathys Tel",
+    "away",
+    3.0,
+    0.0,
+    "SUB",
+    false
+   ],
+   [
+    "Regan Slater",
+    "home",
+    2.0,
+    1.0,
+    "CM-L",
+    true
+   ],
+   [
+    "Mohamed Belloumi",
+    "home",
+    2.0,
+    2.0,
+    "SUB",
+    false
+   ],
+   [
+    "Rodrigo Bentancur",
+    "away",
+    2.0,
+    0.0,
+    "LM",
+    true
+   ],
+   [
+    "Dominic Solanke",
+    "away",
+    2.0,
+    2.0,
+    "F",
+    true
+   ],
+   [
+    "Luca Williams-Barnett",
+    "away",
+    2.0,
+    1.0,
+    "AM-L",
+    true
+   ],
+   [
+    "Lewie Coyle",
+    "home",
+    1.0,
+    0.0,
+    "RB",
+    true
+   ],
+   [
+    "Matt Crooks",
+    "home",
+    1.0,
+    0.0,
+    "CM-R",
+    true
+   ],
+   [
+    "Ilyas Ansah",
+    "home",
+    1.0,
+    1.0,
+    "SUB",
+    false
+   ],
+   [
+    "Micky van de Ven",
+    "away",
+    1.0,
+    1.0,
+    "CD-L",
+    true
+   ],
+   [
+    "Tosin Adarabioyo",
+    "away",
+    1.0,
+    0.0,
+    "CD-R",
+    true
+   ],
+   [
+    "Archie Gray",
+    "away",
+    1.0,
+    0.0,
+    "RM",
+    true
+   ]
+  ]
  }
 }
