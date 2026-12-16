@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-16T00:35:35+00:00",
+ "updated_utc": "2026-12-16T09:48:19+00:00",
  "matches": [
   {
    "id": "401915731",
@@ -129,7 +129,7 @@
        },
        "close": {
         "line": "o4.5",
-        "odds": "-105"
+        "odds": "+100"
        }
       },
       "under": {
@@ -139,7 +139,7 @@
        },
        "close": {
         "line": "u4.5",
-        "odds": "-125"
+        "odds": "-130"
        }
       }
      },
@@ -436,7 +436,7 @@
        },
        "close": {
         "line": "u3.5",
-        "odds": "-160"
+        "odds": "-155"
        }
       }
      },
@@ -450,7 +450,7 @@
        },
        "close": {
         "line": "-1.5",
-        "odds": "-165"
+        "odds": "-170"
        }
       },
       "away": {
@@ -460,7 +460,7 @@
        },
        "close": {
         "line": "+1.5",
-        "odds": "+115"
+        "odds": "+120"
        }
       }
      },
@@ -733,7 +733,7 @@
        },
        "close": {
         "line": "o3.5",
-        "odds": "-120"
+        "odds": "-115"
        }
       },
       "under": {
@@ -743,7 +743,7 @@
        },
        "close": {
         "line": "u3.5",
-        "odds": "-105"
+        "odds": "-110"
        }
       }
      },
@@ -779,7 +779,7 @@
         "odds": "-750"
        },
        "close": {
-        "odds": "-700"
+        "odds": "-750"
        }
       },
       "away": {
@@ -787,7 +787,7 @@
         "odds": "+1400"
        },
        "close": {
-        "odds": "+1500"
+        "odds": "+1600"
        }
       },
       "draw": {
@@ -799,7 +799,7 @@
        }
       }
      },
-     "details": "FCN -700"
+     "details": "FCN -750"
     }
    ],
    "round": "league-phase"
@@ -1811,7 +1811,7 @@
       "priority": 1
      },
      "drawOdds": {
-      "moneyLine": 400
+      "moneyLine": 390
      },
      "total": {
       "displayName": "Total",
@@ -1847,7 +1847,7 @@
        },
        "close": {
         "line": "-1.5",
-        "odds": "-110"
+        "odds": "-105"
        }
       },
       "away": {
@@ -1869,7 +1869,7 @@
         "odds": "-205"
        },
        "close": {
-        "odds": "-270"
+        "odds": "-260"
        }
       },
       "away": {
@@ -1885,11 +1885,11 @@
         "odds": "+330"
        },
        "close": {
-        "odds": "+400"
+        "odds": "+390"
        }
       }
      },
-     "details": "BOU -270"
+     "details": "BOU -260"
     }
    ],
    "round": "2026-27-english-premier-league"
@@ -2045,7 +2045,7 @@
        },
        "close": {
         "line": "-1.5",
-        "odds": "-165"
+        "odds": "-160"
        }
       },
       "away": {
