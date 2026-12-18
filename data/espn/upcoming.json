@@ -1,1700 +1,6 @@
 {
- "updated_utc": "2026-12-17T11:07:27+00:00",
+ "updated_utc": "2026-12-18T01:27:22+00:00",
  "matches": [
-  {
-   "id": "401915731",
-   "comp": "UECL",
-   "kickoff_utc": "2026-12-17T20:00Z",
-   "home": "Ajax Amsterdam",
-   "away": "Getafe",
-   "referee": null,
-   "odds": [
-    {
-     "overUnder": 3.5,
-     "provider": {
-      "id": "100",
-      "name": "DraftKings",
-      "priority": 1,
-      "displayName": "DraftKings"
-     },
-     "drawOdds": {
-      "moneyLine": 390
-     },
-     "total": {
-      "displayName": "Total",
-      "shortDisplayName": "Total",
-      "over": {
-       "open": {
-        "line": "o2.5",
-        "odds": "-165"
-       },
-       "close": {
-        "line": "o3.5",
-        "odds": "+130"
-       }
-      },
-      "under": {
-       "open": {
-        "line": "u2.5",
-        "odds": "+125"
-       },
-       "close": {
-        "line": "u3.5",
-        "odds": "-165"
-       }
-      }
-     },
-     "pointSpread": {
-      "displayName": "Spread",
-      "shortDisplayName": "Spread",
-      "home": {
-       "open": {
-        "line": "-0.5",
-        "odds": "-200"
-       },
-       "close": {
-        "line": "-1.5",
-        "odds": "+110"
-       }
-      },
-      "away": {
-       "open": {
-        "line": "+0.5",
-        "odds": "+135"
-       },
-       "close": {
-        "line": "+1.5",
-        "odds": "-155"
-       }
-      }
-     },
-     "moneyline": {
-      "displayName": "Moneyline",
-      "shortDisplayName": "ML",
-      "home": {
-       "open": {
-        "odds": "-180"
-       },
-       "close": {
-        "odds": "-225"
-       }
-      },
-      "away": {
-       "open": {
-        "odds": "+450"
-       },
-       "close": {
-        "odds": "+550"
-       }
-      },
-      "draw": {
-       "open": {
-        "odds": "+330"
-       },
-       "close": {
-        "odds": "+390"
-       }
-      }
-     },
-     "details": "AJA -225"
-    }
-   ],
-   "round": "league-phase"
-  },
-  {
-   "id": "401915627",
-   "comp": "UECL",
-   "kickoff_utc": "2026-12-17T20:00Z",
-   "home": "AS Monaco",
-   "away": "Lincoln Red Imps",
-   "referee": null,
-   "odds": [
-    {
-     "overUnder": 4.5,
-     "provider": {
-      "id": "100",
-      "name": "DraftKings",
-      "priority": 1
-     },
-     "drawOdds": {
-      "moneyLine": 1700
-     },
-     "total": {
-      "displayName": "Total",
-      "shortDisplayName": "Total",
-      "over": {
-       "open": {
-        "line": "o4.5",
-        "odds": "+120"
-       },
-       "close": {
-        "line": "o4.5",
-        "odds": "+100"
-       }
-      },
-      "under": {
-       "open": {
-        "line": "u4.5",
-        "odds": "-160"
-       },
-       "close": {
-        "line": "u4.5",
-        "odds": "-125"
-       }
-      }
-     },
-     "pointSpread": {
-      "displayName": "Spread",
-      "shortDisplayName": "Spread",
-      "home": {
-       "open": {
-        "line": "-3.5",
-        "odds": "+100"
-       },
-       "close": {
-        "line": "-3.5",
-        "odds": "-115"
-       }
-      },
-      "away": {
-       "open": {
-        "line": "+3.5",
-        "odds": "-140"
-       },
-       "close": {
-        "line": "+3.5",
-        "odds": "-120"
-       }
-      }
-     },
-     "moneyline": {
-      "displayName": "Moneyline",
-      "shortDisplayName": "ML",
-      "home": {
-       "open": {
-        "odds": "-3000"
-       },
-       "close": {
-        "odds": "-2500"
-       }
-      },
-      "away": {
-       "open": {
-        "odds": "+4500"
-       },
-       "close": {
-        "odds": "+3000"
-       }
-      },
-      "draw": {
-       "open": {
-        "odds": "+1400"
-       },
-       "close": {
-        "odds": "+1700"
-       }
-      }
-     },
-     "details": "MON -2500"
-    }
-   ],
-   "round": "league-phase"
-  },
-  {
-   "id": "401915626",
-   "comp": "UECL",
-   "kickoff_utc": "2026-12-17T20:00Z",
-   "home": "Atalanta",
-   "away": "Mjällby AIF",
-   "referee": null,
-   "odds": [
-    {
-     "overUnder": 3.5,
-     "provider": {
-      "id": "100",
-      "name": "DraftKings",
-      "priority": 1
-     },
-     "drawOdds": {
-      "moneyLine": 750
-     },
-     "total": {
-      "displayName": "Total",
-      "shortDisplayName": "Total",
-      "over": {
-       "open": {
-        "line": "o3.5",
-        "odds": "-115"
-       },
-       "close": {
-        "line": "o3.5",
-        "odds": "-120"
-       }
-      },
-      "under": {
-       "open": {
-        "line": "u3.5",
-        "odds": "-115"
-       },
-       "close": {
-        "line": "u3.5",
-        "odds": "-105"
-       }
-      }
-     },
-     "pointSpread": {
-      "displayName": "Spread",
-      "shortDisplayName": "Spread",
-      "home": {
-       "open": {
-        "line": "-2.5",
-        "odds": "+120"
-       },
-       "close": {
-        "line": "-2.5",
-        "odds": "+105"
-       }
-      },
-      "away": {
-       "open": {
-        "line": "+2.5",
-        "odds": "-180"
-       },
-       "close": {
-        "line": "+2.5",
-        "odds": "-145"
-       }
-      }
-     },
-     "moneyline": {
-      "displayName": "Moneyline",
-      "shortDisplayName": "ML",
-      "home": {
-       "open": {
-        "odds": "-525"
-       },
-       "close": {
-        "odds": "-650"
-       }
-      },
-      "away": {
-       "open": {
-        "odds": "+1100"
-       },
-       "close": {
-        "odds": "+1400"
-       }
-      },
-      "draw": {
-       "open": {
-        "odds": "+650"
-       },
-       "close": {
-        "odds": "+750"
-       }
-      }
-     },
-     "details": "ATA -650"
-    }
-   ],
-   "round": "league-phase"
-  },
-  {
-   "id": "401915623",
-   "comp": "UECL",
-   "kickoff_utc": "2026-12-17T20:00Z",
-   "home": "Borac Banja Luka",
-   "away": "Riga FC",
-   "referee": null,
-   "odds": [
-    {
-     "overUnder": 3.5,
-     "provider": {
-      "id": "100",
-      "name": "DraftKings",
-      "priority": 1
-     },
-     "drawOdds": {
-      "moneyLine": 295
-     },
-     "total": {
-      "displayName": "Total",
-      "shortDisplayName": "Total",
-      "over": {
-       "open": {
-        "line": "o2.5",
-        "odds": "-165"
-       },
-       "close": {
-        "line": "o3.5",
-        "odds": "+135"
-       }
-      },
-      "under": {
-       "open": {
-        "line": "u2.5",
-        "odds": "+125"
-       },
-       "close": {
-        "line": "u3.5",
-        "odds": "-175"
-       }
-      }
-     },
-     "pointSpread": {
-      "displayName": "Spread",
-      "shortDisplayName": "Spread",
-      "home": {
-       "open": {
-        "line": "-0.5",
-        "odds": "-105"
-       },
-       "close": {
-        "line": "-0.5",
-        "odds": "-120"
-       }
-      },
-      "away": {
-       "open": {
-        "line": "+0.5",
-        "odds": "-135"
-       },
-       "close": {
-        "line": "+0.5",
-        "odds": "-115"
-       }
-      }
-     },
-     "moneyline": {
-      "displayName": "Moneyline",
-      "shortDisplayName": "ML",
-      "home": {
-       "open": {
-        "odds": "+105"
-       },
-       "close": {
-        "odds": "-110"
-       }
-      },
-      "away": {
-       "open": {
-        "odds": "+240"
-       },
-       "close": {
-        "odds": "+265"
-       }
-      },
-      "draw": {
-       "open": {
-        "odds": "+260"
-       },
-       "close": {
-        "odds": "+295"
-       }
-      }
-     },
-     "details": "BBL -110"
-    }
-   ],
-   "round": "league-phase"
-  },
-  {
-   "id": "401915614",
-   "comp": "UECL",
-   "kickoff_utc": "2026-12-17T20:00Z",
-   "home": "Braga",
-   "away": "Egnatia",
-   "referee": null,
-   "odds": [
-    {
-     "overUnder": 3.5,
-     "provider": {
-      "id": "100",
-      "name": "DraftKings",
-      "priority": 1
-     },
-     "drawOdds": {
-      "moneyLine": 550
-     },
-     "total": {
-      "displayName": "Total",
-      "shortDisplayName": "Total",
-      "over": {
-       "open": {
-        "line": "o3.5",
-        "odds": "+120"
-       },
-       "close": {
-        "line": "o3.5",
-        "odds": "+125"
-       }
-      },
-      "under": {
-       "open": {
-        "line": "u3.5",
-        "odds": "-160"
-       },
-       "close": {
-        "line": "u3.5",
-        "odds": "-160"
-       }
-      }
-     },
-     "pointSpread": {
-      "displayName": "Spread",
-      "shortDisplayName": "Spread",
-      "home": {
-       "open": {
-        "line": "-1.5",
-        "odds": "-180"
-       },
-       "close": {
-        "line": "-1.5",
-        "odds": "-165"
-       }
-      },
-      "away": {
-       "open": {
-        "line": "+1.5",
-        "odds": "+125"
-       },
-       "close": {
-        "line": "+1.5",
-        "odds": "+120"
-       }
-      }
-     },
-     "moneyline": {
-      "displayName": "Moneyline",
-      "shortDisplayName": "ML",
-      "home": {
-       "open": {
-        "odds": "-500"
-       },
-       "close": {
-        "odds": "-450"
-       }
-      },
-      "away": {
-       "open": {
-        "odds": "+1200"
-       },
-       "close": {
-        "odds": "+1200"
-       }
-      },
-      "draw": {
-       "open": {
-        "odds": "+600"
-       },
-       "close": {
-        "odds": "+550"
-       }
-      }
-     },
-     "details": "SCB -450"
-    }
-   ],
-   "round": "league-phase"
-  },
-  {
-   "id": "401915615",
-   "comp": "UECL",
-   "kickoff_utc": "2026-12-17T20:00Z",
-   "home": "CSKA Sofia",
-   "away": "FC Thun",
-   "referee": null,
-   "odds": [
-    {
-     "overUnder": 3.5,
-     "provider": {
-      "id": "100",
-      "name": "DraftKings",
-      "priority": 1
-     },
-     "drawOdds": {
-      "moneyLine": 320
-     },
-     "total": {
-      "displayName": "Total",
-      "shortDisplayName": "Total",
-      "over": {
-       "open": {
-        "line": "o3.5",
-        "odds": "+135"
-       },
-       "close": {
-        "line": "o3.5",
-        "odds": "+130"
-       }
-      },
-      "under": {
-       "open": {
-        "line": "u3.5",
-        "odds": "-180"
-       },
-       "close": {
-        "line": "u3.5",
-        "odds": "-165"
-       }
-      }
-     },
-     "pointSpread": {
-      "displayName": "Spread",
-      "shortDisplayName": "Spread",
-      "home": {
-       "open": {
-        "line": "-0.5",
-        "odds": "-155"
-       },
-       "close": {
-        "line": "-0.5",
-        "odds": "-165"
-       }
-      },
-      "away": {
-       "open": {
-        "line": "+0.5",
-        "odds": "+110"
-       },
-       "close": {
-        "line": "+0.5",
-        "odds": "+120"
-       }
-      }
-     },
-     "moneyline": {
-      "displayName": "Moneyline",
-      "shortDisplayName": "ML",
-      "home": {
-       "open": {
-        "odds": "-140"
-       },
-       "close": {
-        "odds": "-150"
-       }
-      },
-      "away": {
-       "open": {
-        "odds": "+340"
-       },
-       "close": {
-        "odds": "+370"
-       }
-      },
-      "draw": {
-       "open": {
-        "odds": "+310"
-       },
-       "close": {
-        "odds": "+320"
-       }
-      }
-     },
-     "details": "CSKA -150"
-    }
-   ],
-   "round": "league-phase"
-  },
-  {
-   "id": "401915625",
-   "comp": "UECL",
-   "kickoff_utc": "2026-12-17T20:00Z",
-   "home": "FC Lugano",
-   "away": "Sint-Truidense",
-   "referee": null,
-   "odds": [
-    {
-     "overUnder": 3.5,
-     "provider": {
-      "id": "100",
-      "name": "DraftKings",
-      "priority": 1
-     },
-     "drawOdds": {
-      "moneyLine": 285
-     },
-     "total": {
-      "displayName": "Total",
-      "shortDisplayName": "Total",
-      "over": {
-       "open": {
-        "line": "o3.5",
-        "odds": "+125"
-       },
-       "close": {
-        "line": "o3.5",
-        "odds": "+125"
-       }
-      },
-      "under": {
-       "open": {
-        "line": "u3.5",
-        "odds": "-170"
-       },
-       "close": {
-        "line": "u3.5",
-        "odds": "-160"
-       }
-      }
-     },
-     "pointSpread": {
-      "displayName": "Spread",
-      "shortDisplayName": "Spread",
-      "home": {
-       "open": {
-        "line": "-0.5",
-        "odds": "+105"
-       },
-       "close": {
-        "line": "-0.5",
-        "odds": "+105"
-       }
-      },
-      "away": {
-       "open": {
-        "line": "+0.5",
-        "odds": "-150"
-       },
-       "close": {
-        "line": "+0.5",
-        "odds": "-150"
-       }
-      }
-     },
-     "moneyline": {
-      "displayName": "Moneyline",
-      "shortDisplayName": "ML",
-      "home": {
-       "open": {
-        "odds": "+110"
-       },
-       "close": {
-        "odds": "+115"
-       }
-      },
-      "away": {
-       "open": {
-        "odds": "+215"
-       },
-       "close": {
-        "odds": "+205"
-       }
-      },
-      "draw": {
-       "open": {
-        "odds": "+275"
-       },
-       "close": {
-        "odds": "+285"
-       }
-      }
-     },
-     "details": "LUG +115"
-    }
-   ],
-   "round": "league-phase"
-  },
-  {
-   "id": "401915730",
-   "comp": "UECL",
-   "kickoff_utc": "2026-12-17T20:00Z",
-   "home": "FC Midtjylland",
-   "away": "Hajduk Split",
-   "referee": null,
-   "odds": null,
-   "round": "league-phase"
-  },
-  {
-   "id": "401915729",
-   "comp": "UECL",
-   "kickoff_utc": "2026-12-17T20:00Z",
-   "home": "FC Nordsjælland",
-   "away": "KuPS Kuopio",
-   "referee": null,
-   "odds": [
-    {
-     "overUnder": 3.5,
-     "provider": {
-      "id": "100",
-      "name": "DraftKings",
-      "priority": 1
-     },
-     "drawOdds": {
-      "moneyLine": 1000
-     },
-     "total": {
-      "displayName": "Total",
-      "shortDisplayName": "Total",
-      "over": {
-       "open": {
-        "line": "o3.5",
-        "odds": "-120"
-       },
-       "close": {
-        "line": "o3.5",
-        "odds": "-130"
-       }
-      },
-      "under": {
-       "open": {
-        "line": "u3.5",
-        "odds": "-110"
-       },
-       "close": {
-        "line": "u3.5",
-        "odds": "+105"
-       }
-      }
-     },
-     "pointSpread": {
-      "displayName": "Spread",
-      "shortDisplayName": "Spread",
-      "home": {
-       "open": {
-        "line": "-2.5",
-        "odds": "+100"
-       },
-       "close": {
-        "line": "-2.5",
-        "odds": "-130"
-       }
-      },
-      "away": {
-       "open": {
-        "line": "+2.5",
-        "odds": "-145"
-       },
-       "close": {
-        "line": "+2.5",
-        "odds": "-105"
-       }
-      }
-     },
-     "moneyline": {
-      "displayName": "Moneyline",
-      "shortDisplayName": "ML",
-      "home": {
-       "open": {
-        "odds": "-750"
-       },
-       "close": {
-        "odds": "-1000"
-       }
-      },
-      "away": {
-       "open": {
-        "odds": "+1400"
-       },
-       "close": {
-        "odds": "+2000"
-       }
-      },
-      "draw": {
-       "open": {
-        "odds": "+800"
-       },
-       "close": {
-        "odds": "+1000"
-       }
-      }
-     },
-     "details": "FCN -1000"
-    }
-   ],
-   "round": "league-phase"
-  },
-  {
-   "id": "401915624",
-   "comp": "UECL",
-   "kickoff_utc": "2026-12-17T20:00Z",
-   "home": "FC Twente",
-   "away": "Kairat Almaty",
-   "referee": null,
-   "odds": [
-    {
-     "overUnder": 3.5,
-     "provider": {
-      "id": "100",
-      "name": "DraftKings",
-      "priority": 1
-     },
-     "drawOdds": {
-      "moneyLine": 800
-     },
-     "total": {
-      "displayName": "Total",
-      "shortDisplayName": "Total",
-      "over": {
-       "open": {
-        "line": "o3.5",
-        "odds": "-115"
-       },
-       "close": {
-        "line": "o3.5",
-        "odds": "-120"
-       }
-      },
-      "under": {
-       "open": {
-        "line": "u3.5",
-        "odds": "-115"
-       },
-       "close": {
-        "line": "u3.5",
-        "odds": "-105"
-       }
-      }
-     },
-     "pointSpread": {
-      "displayName": "Spread",
-      "shortDisplayName": "Spread",
-      "home": {
-       "open": {
-        "line": "-2.5",
-        "odds": "+120"
-       },
-       "close": {
-        "line": "-2.5",
-        "odds": "+105"
-       }
-      },
-      "away": {
-       "open": {
-        "line": "+2.5",
-        "odds": "-170"
-       },
-       "close": {
-        "line": "+2.5",
-        "odds": "-145"
-       }
-      }
-     },
-     "moneyline": {
-      "displayName": "Moneyline",
-      "shortDisplayName": "ML",
-      "home": {
-       "open": {
-        "odds": "-550"
-       },
-       "close": {
-        "odds": "-650"
-       }
-      },
-      "away": {
-       "open": {
-        "odds": "+1200"
-       },
-       "close": {
-        "odds": "+1400"
-       }
-      },
-      "draw": {
-       "open": {
-        "odds": "+650"
-       },
-       "close": {
-        "odds": "+800"
-       }
-      }
-     },
-     "details": "TWE -650"
-    }
-   ],
-   "round": "league-phase"
-  },
-  {
-   "id": "401915619",
-   "comp": "UECL",
-   "kickoff_utc": "2026-12-17T20:00Z",
-   "home": "Inter D'Escaldes",
-   "away": "AGF",
-   "referee": null,
-   "odds": [
-    {
-     "overUnder": 3.5,
-     "provider": {
-      "id": "100",
-      "name": "DraftKings",
-      "priority": 1
-     },
-     "drawOdds": {
-      "moneyLine": 380
-     },
-     "total": {
-      "displayName": "Total",
-      "shortDisplayName": "Total",
-      "over": {
-       "open": {
-        "line": "o2.5",
-        "odds": "-180"
-       },
-       "close": {
-        "line": "o3.5",
-        "odds": "+140"
-       }
-      },
-      "under": {
-       "open": {
-        "line": "u2.5",
-        "odds": "+135"
-       },
-       "close": {
-        "line": "u3.5",
-        "odds": "-180"
-       }
-      }
-     },
-     "pointSpread": {
-      "displayName": "Spread",
-      "shortDisplayName": "Spread",
-      "home": {
-       "open": {
-        "line": "+1.5",
-        "odds": "-170"
-       },
-       "close": {
-        "line": "+1.5",
-        "odds": "-160"
-       }
-      },
-      "away": {
-       "open": {
-        "line": "-1.5",
-        "odds": "+115"
-       },
-       "close": {
-        "line": "-1.5",
-        "odds": "+115"
-       }
-      }
-     },
-     "moneyline": {
-      "displayName": "Moneyline",
-      "shortDisplayName": "ML",
-      "home": {
-       "open": {
-        "odds": "+475"
-       },
-       "close": {
-        "odds": "+500"
-       }
-      },
-      "away": {
-       "open": {
-        "odds": "-205"
-       },
-       "close": {
-        "odds": "-205"
-       }
-      },
-      "draw": {
-       "open": {
-        "odds": "+370"
-       },
-       "close": {
-        "odds": "+380"
-       }
-      }
-     },
-     "details": "AGF -205"
-    }
-   ],
-   "round": "league-phase"
-  },
-  {
-   "id": "401915621",
-   "comp": "UECL",
-   "kickoff_utc": "2026-12-17T20:00Z",
-   "home": "Jablonec",
-   "away": "Iberia 1999",
-   "referee": null,
-   "odds": [
-    {
-     "overUnder": 2.5,
-     "provider": {
-      "id": "100",
-      "name": "DraftKings",
-      "priority": 1
-     },
-     "drawOdds": {
-      "moneyLine": 380
-     },
-     "total": {
-      "displayName": "Total",
-      "shortDisplayName": "Total",
-      "over": {
-       "open": {
-        "line": "o2.5",
-        "odds": "-170"
-       },
-       "close": {
-        "line": "o2.5",
-        "odds": "-150"
-       }
-      },
-      "under": {
-       "open": {
-        "line": "u2.5",
-        "odds": "+130"
-       },
-       "close": {
-        "line": "u2.5",
-        "odds": "+115"
-       }
-      }
-     },
-     "pointSpread": {
-      "displayName": "Spread",
-      "shortDisplayName": "Spread",
-      "home": {
-       "open": {
-        "line": "-1.5",
-        "odds": "-110"
-       },
-       "close": {
-        "line": "-1.5",
-        "odds": "+105"
-       }
-      },
-      "away": {
-       "open": {
-        "line": "+1.5",
-        "odds": "-130"
-       },
-       "close": {
-        "line": "+1.5",
-        "odds": "-145"
-       }
-      }
-     },
-     "moneyline": {
-      "displayName": "Moneyline",
-      "shortDisplayName": "ML",
-      "home": {
-       "open": {
-        "odds": "-285"
-       },
-       "close": {
-        "odds": "-230"
-       }
-      },
-      "away": {
-       "open": {
-        "odds": "+700"
-       },
-       "close": {
-        "odds": "+600"
-       }
-      },
-      "draw": {
-       "open": {
-        "odds": "+400"
-       },
-       "close": {
-        "odds": "+380"
-       }
-      }
-     },
-     "details": "JABL -230"
-    }
-   ],
-   "round": "league-phase"
-  },
-  {
-   "id": "401915618",
-   "comp": "UECL",
-   "kickoff_utc": "2026-12-17T20:00Z",
-   "home": "KAA Gent",
-   "away": "SK Brann",
-   "referee": null,
-   "odds": [
-    {
-     "overUnder": 3.5,
-     "provider": {
-      "id": "100",
-      "name": "DraftKings",
-      "priority": 1
-     },
-     "drawOdds": {
-      "moneyLine": 300
-     },
-     "total": {
-      "displayName": "Total",
-      "shortDisplayName": "Total",
-      "over": {
-       "open": {
-        "line": "o3.5",
-        "odds": "+125"
-       },
-       "close": {
-        "line": "o3.5",
-        "odds": "+135"
-       }
-      },
-      "under": {
-       "open": {
-        "line": "u3.5",
-        "odds": "-165"
-       },
-       "close": {
-        "line": "u3.5",
-        "odds": "-170"
-       }
-      }
-     },
-     "pointSpread": {
-      "displayName": "Spread",
-      "shortDisplayName": "Spread",
-      "home": {
-       "open": {
-        "line": "-0.5",
-        "odds": "-175"
-       },
-       "close": {
-        "line": "-0.5",
-        "odds": "-140"
-       }
-      },
-      "away": {
-       "open": {
-        "line": "+0.5",
-        "odds": "+120"
-       },
-       "close": {
-        "line": "+0.5",
-        "odds": "+100"
-       }
-      }
-     },
-     "moneyline": {
-      "displayName": "Moneyline",
-      "shortDisplayName": "ML",
-      "home": {
-       "open": {
-        "odds": "-160"
-       },
-       "close": {
-        "odds": "-125"
-       }
-      },
-      "away": {
-       "open": {
-        "odds": "+380"
-       },
-       "close": {
-        "odds": "+310"
-       }
-      },
-      "draw": {
-       "open": {
-        "odds": "+320"
-       },
-       "close": {
-        "odds": "+300"
-       }
-      }
-     },
-     "details": "GENT -125"
-    }
-   ],
-   "round": "league-phase"
-  },
-  {
-   "id": "401915620",
-   "comp": "UECL",
-   "kickoff_utc": "2026-12-17T20:00Z",
-   "home": "Kauno Zalgiris",
-   "away": "SC Freiburg",
-   "referee": null,
-   "odds": [
-    {
-     "overUnder": 2.5,
-     "provider": {
-      "id": "100",
-      "name": "DraftKings",
-      "priority": 1
-     },
-     "drawOdds": {
-      "moneyLine": 600
-     },
-     "total": {
-      "displayName": "Total",
-      "shortDisplayName": "Total",
-      "over": {
-       "open": {
-        "line": "o2.5",
-        "odds": "-185"
-       },
-       "close": {
-        "line": "o2.5",
-        "odds": "-135"
-       }
-      },
-      "under": {
-       "open": {
-        "line": "u2.5",
-        "odds": "+135"
-       },
-       "close": {
-        "line": "u2.5",
-        "odds": "+105"
-       }
-      }
-     },
-     "pointSpread": {
-      "displayName": "Spread",
-      "shortDisplayName": "Spread",
-      "home": {
-       "open": {
-        "line": "+1.5",
-        "odds": "+100"
-       },
-       "close": {
-        "line": "+1.5",
-        "odds": "+115"
-       }
-      },
-      "away": {
-       "open": {
-        "line": "-1.5",
-        "odds": "-145"
-       },
-       "close": {
-        "line": "-1.5",
-        "odds": "-165"
-       }
-      }
-     },
-     "moneyline": {
-      "displayName": "Moneyline",
-      "shortDisplayName": "ML",
-      "home": {
-       "open": {
-        "odds": "+950"
-       },
-       "close": {
-        "odds": "+1500"
-       }
-      },
-      "away": {
-       "open": {
-        "odds": "-400"
-       },
-       "close": {
-        "odds": "-525"
-       }
-      },
-      "draw": {
-       "open": {
-        "odds": "+500"
-       },
-       "close": {
-        "odds": "+600"
-       }
-      }
-     },
-     "details": "SCF -525"
-    }
-   ],
-   "round": "league-phase"
-  },
-  {
-   "id": "401915617",
-   "comp": "UECL",
-   "kickoff_utc": "2026-12-17T20:00Z",
-   "home": "Pafos",
-   "away": "Heart of Midlothian",
-   "referee": null,
-   "odds": [
-    {
-     "overUnder": 3.5,
-     "provider": {
-      "id": "100",
-      "name": "DraftKings",
-      "priority": 1
-     },
-     "drawOdds": {
-      "moneyLine": 285
-     },
-     "total": {
-      "displayName": "Total",
-      "shortDisplayName": "Total",
-      "over": {
-       "open": {
-        "line": "o2.5",
-        "odds": "-170"
-       },
-       "close": {
-        "line": "o3.5",
-        "odds": "+135"
-       }
-      },
-      "under": {
-       "open": {
-        "line": "u2.5",
-        "odds": "+125"
-       },
-       "close": {
-        "line": "u3.5",
-        "odds": "-175"
-       }
-      }
-     },
-     "pointSpread": {
-      "displayName": "Spread",
-      "shortDisplayName": "Spread",
-      "home": {
-       "open": {
-        "line": "-0.5",
-        "odds": "+105"
-       },
-       "close": {
-        "line": "-0.5",
-        "odds": "+135"
-       }
-      },
-      "away": {
-       "open": {
-        "line": "+0.5",
-        "odds": "-155"
-       },
-       "close": {
-        "line": "+0.5",
-        "odds": "-185"
-       }
-      }
-     },
-     "moneyline": {
-      "displayName": "Moneyline",
-      "shortDisplayName": "ML",
-      "home": {
-       "open": {
-        "odds": "+120"
-       },
-       "close": {
-        "odds": "+145"
-       }
-      },
-      "away": {
-       "open": {
-        "odds": "+195"
-       },
-       "close": {
-        "odds": "+160"
-       }
-      },
-      "draw": {
-       "open": {
-        "odds": "+280"
-       },
-       "close": {
-        "odds": "+285"
-       }
-      }
-     },
-     "details": "PAF +145"
-    }
-   ],
-   "round": "league-phase"
-  },
-  {
-   "id": "401915616",
-   "comp": "UECL",
-   "kickoff_utc": "2026-12-17T20:00Z",
-   "home": "Panathinaikos",
-   "away": "Brighton & Hove Albion",
-   "referee": null,
-   "odds": [
-    {
-     "overUnder": 2.5,
-     "provider": {
-      "id": "100",
-      "name": "DraftKings",
-      "priority": 1
-     },
-     "drawOdds": {
-      "moneyLine": 275
-     },
-     "total": {
-      "displayName": "Total",
-      "shortDisplayName": "Total",
-      "over": {
-       "open": {
-        "line": "o2.5",
-        "odds": "-130"
-       },
-       "close": {
-        "line": "o2.5",
-        "odds": "-130"
-       }
-      },
-      "under": {
-       "open": {
-        "line": "u2.5",
-        "odds": "+100"
-       },
-       "close": {
-        "line": "u2.5",
-        "odds": "+105"
-       }
-      }
-     },
-     "pointSpread": {
-      "displayName": "Spread",
-      "shortDisplayName": "Spread",
-      "home": {
-       "open": {
-        "line": "+0.5",
-        "odds": "-110"
-       },
-       "close": {
-        "line": "+0.5",
-        "odds": "-110"
-       }
-      },
-      "away": {
-       "open": {
-        "line": "-0.5",
-        "odds": "-135"
-       },
-       "close": {
-        "line": "-0.5",
-        "odds": "-125"
-       }
-      }
-     },
-     "moneyline": {
-      "displayName": "Moneyline",
-      "shortDisplayName": "ML",
-      "home": {
-       "open": {
-        "odds": "+310"
-       },
-       "close": {
-        "odds": "+300"
-       }
-      },
-      "away": {
-       "open": {
-        "odds": "-120"
-       },
-       "close": {
-        "odds": "-115"
-       }
-      },
-      "draw": {
-       "open": {
-        "odds": "+270"
-       },
-       "close": {
-        "odds": "+275"
-       }
-      }
-     },
-     "details": "BHA -115"
-    }
-   ],
-   "round": "league-phase"
-  },
-  {
-   "id": "401915622",
-   "comp": "UECL",
-   "kickoff_utc": "2026-12-17T20:00Z",
-   "home": "Red Star Belgrade",
-   "away": "Trabzonspor",
-   "referee": null,
-   "odds": [
-    {
-     "overUnder": 2.5,
-     "provider": {
-      "id": "100",
-      "name": "DraftKings",
-      "priority": 1
-     },
-     "drawOdds": {
-      "moneyLine": 275
-     },
-     "total": {
-      "displayName": "Total",
-      "shortDisplayName": "Total",
-      "over": {
-       "open": {
-        "line": "o2.5",
-        "odds": "-165"
-       },
-       "close": {
-        "line": "o2.5",
-        "odds": "-165"
-       }
-      },
-      "under": {
-       "open": {
-        "line": "u2.5",
-        "odds": "+125"
-       },
-       "close": {
-        "line": "u2.5",
-        "odds": "+130"
-       }
-      }
-     },
-     "pointSpread": {
-      "displayName": "Spread",
-      "shortDisplayName": "Spread",
-      "home": {
-       "open": {
-        "line": "-0.5",
-        "odds": "+115"
-       },
-       "close": {
-        "line": "-0.5",
-        "odds": "+100"
-       }
-      },
-      "away": {
-       "open": {
-        "line": "+0.5",
-        "odds": "-165"
-       },
-       "close": {
-        "line": "+0.5",
-        "odds": "-135"
-       }
-      }
-     },
-     "moneyline": {
-      "displayName": "Moneyline",
-      "shortDisplayName": "ML",
-      "home": {
-       "open": {
-        "odds": "+125"
-       },
-       "close": {
-        "odds": "+110"
-       }
-      },
-      "away": {
-       "open": {
-        "odds": "+195"
-       },
-       "close": {
-        "odds": "+230"
-       }
-      },
-      "draw": {
-       "open": {
-        "odds": "+260"
-       },
-       "close": {
-        "odds": "+275"
-       }
-      }
-     },
-     "details": "RSB +110"
-    }
-   ],
-   "round": "league-phase"
-  },
-  {
-   "id": "401915613",
-   "comp": "UECL",
-   "kickoff_utc": "2026-12-17T20:00Z",
-   "home": "Universitatea Craiova",
-   "away": "F.C. København",
-   "referee": null,
-   "odds": [
-    {
-     "overUnder": 2.5,
-     "provider": {
-      "id": "100",
-      "name": "DraftKings",
-      "priority": 1
-     },
-     "drawOdds": {
-      "moneyLine": 245
-     },
-     "total": {
-      "displayName": "Total",
-      "shortDisplayName": "Total",
-      "over": {
-       "open": {
-        "line": "o2.5",
-        "odds": "+100"
-       },
-       "close": {
-        "line": "o2.5",
-        "odds": "-110"
-       }
-      },
-      "under": {
-       "open": {
-        "line": "u2.5",
-        "odds": "-135"
-       },
-       "close": {
-        "line": "u2.5",
-        "odds": "-115"
-       }
-      }
-     },
-     "pointSpread": {
-      "displayName": "Spread",
-      "shortDisplayName": "Spread",
-      "home": {
-       "open": {
-        "line": "-0.5",
-        "odds": "+140"
-       },
-       "close": {
-        "line": "-0.5",
-        "odds": "+125"
-       }
-      },
-      "away": {
-       "open": {
-        "line": "+0.5",
-        "odds": "-205"
-       },
-       "close": {
-        "line": "+0.5",
-        "odds": "-175"
-       }
-      }
-     },
-     "moneyline": {
-      "displayName": "Moneyline",
-      "shortDisplayName": "ML",
-      "home": {
-       "open": {
-        "odds": "+155"
-       },
-       "close": {
-        "odds": "+140"
-       }
-      },
-      "away": {
-       "open": {
-        "odds": "+175"
-       },
-       "close": {
-        "odds": "+195"
-       }
-      },
-      "draw": {
-       "open": {
-        "odds": "+230"
-       },
-       "close": {
-        "odds": "+245"
-       }
-      }
-     },
-     "details": "CRA +140"
-    }
-   ],
-   "round": "league-phase"
-  },
   {
    "id": "401879203",
    "comp": "PL",
@@ -2045,7 +351,7 @@
        },
        "close": {
         "line": "-1.5",
-        "odds": "-155"
+        "odds": "-160"
        }
       },
       "away": {
@@ -2055,7 +361,7 @@
        },
        "close": {
         "line": "+1.5",
-        "odds": "+110"
+        "odds": "+115"
        }
       }
      },
@@ -2120,7 +426,7 @@
        },
        "close": {
         "line": "o2.5",
-        "odds": "-155"
+        "odds": "-160"
        }
       },
       "under": {
@@ -2130,7 +436,7 @@
        },
        "close": {
         "line": "u2.5",
-        "odds": "+125"
+        "odds": "+130"
        }
       }
      },
@@ -2144,7 +450,7 @@
        },
        "close": {
         "line": "-0.5",
-        "odds": "-130"
+        "odds": "-125"
        }
       },
       "away": {
@@ -2154,7 +460,7 @@
        },
        "close": {
         "line": "+0.5",
-        "odds": "-105"
+        "odds": "-110"
        }
       }
      },
@@ -2220,7 +526,7 @@
        },
        "close": {
         "line": "o3.5",
-        "odds": "+130"
+        "odds": "+135"
        }
       },
       "under": {
@@ -2230,7 +536,7 @@
        },
        "close": {
         "line": "u3.5",
-        "odds": "-170"
+        "odds": "-165"
        }
       }
      },
@@ -2244,7 +550,7 @@
        },
        "close": {
         "line": "-1.5",
-        "odds": "-125"
+        "odds": "-120"
        }
       },
       "away": {
@@ -2254,7 +560,7 @@
        },
        "close": {
         "line": "+1.5",
-        "odds": "-120"
+        "odds": "-115"
        }
       }
      },
@@ -2329,7 +635,7 @@
        },
        "close": {
         "line": "u2.5",
-        "odds": "-135"
+        "odds": "-130"
        }
       }
      },
@@ -2353,7 +659,7 @@
        },
        "close": {
         "line": "+0.5",
-        "odds": "-145"
+        "odds": "-140"
        }
       }
      },
@@ -2365,7 +671,7 @@
         "odds": "+100"
        },
        "close": {
-        "odds": "+115"
+        "odds": "+110"
        }
       },
       "away": {
@@ -2373,7 +679,7 @@
         "odds": "+270"
        },
        "close": {
-        "odds": "+245"
+        "odds": "+260"
        }
       },
       "draw": {
@@ -2385,7 +691,7 @@
        }
       }
      },
-     "details": "NFO +115"
+     "details": "NFO +110"
     }
    ],
    "round": "2026-27-english-premier-league"
@@ -2418,7 +724,7 @@
        },
        "close": {
         "line": "o2.5",
-        "odds": "-105"
+        "odds": "+100"
        }
       },
       "under": {
@@ -2452,7 +758,7 @@
        },
        "close": {
         "line": "+0.5",
-        "odds": "-175"
+        "odds": "-170"
        }
       }
      },
@@ -2464,7 +770,7 @@
         "odds": "+105"
        },
        "close": {
-        "odds": "+130"
+        "odds": "+135"
        }
       },
       "away": {
@@ -2484,7 +790,7 @@
        }
       }
      },
-     "details": "SUN +130"
+     "details": "SUN +135"
     }
    ],
    "round": "2026-27-english-premier-league"
@@ -2505,7 +811,7 @@
       "priority": 1
      },
      "drawOdds": {
-      "moneyLine": 425
+      "moneyLine": 450
      },
      "total": {
       "displayName": "Total",
@@ -2517,7 +823,7 @@
        },
        "close": {
         "line": "o3.5",
-        "odds": "+110"
+        "odds": "+115"
        }
       },
       "under": {
@@ -2527,7 +833,7 @@
        },
        "close": {
         "line": "u3.5",
-        "odds": "-145"
+        "odds": "-140"
        }
       }
      },
@@ -2541,7 +847,7 @@
        },
        "close": {
         "line": "-1.5",
-        "odds": "-115"
+        "odds": "-110"
        }
       },
       "away": {
@@ -2563,7 +869,7 @@
         "odds": "-225"
        },
        "close": {
-        "odds": "-285"
+        "odds": "-270"
        }
       },
       "away": {
@@ -2579,11 +885,111 @@
         "odds": "+360"
        },
        "close": {
-        "odds": "+425"
+        "odds": "+450"
        }
       }
      },
-     "details": "ARS -285"
+     "details": "ARS -270"
+    }
+   ],
+   "round": "2026-27-english-premier-league"
+  },
+  {
+   "id": "401879202",
+   "comp": "PL",
+   "kickoff_utc": "2026-12-21T20:00Z",
+   "home": "Chelsea",
+   "away": "Aston Villa",
+   "referee": null,
+   "odds": [
+    {
+     "overUnder": 3.5,
+     "provider": {
+      "id": "100",
+      "name": "DraftKings",
+      "priority": 1,
+      "displayName": "DraftKings"
+     },
+     "drawOdds": {
+      "moneyLine": 280
+     },
+     "total": {
+      "displayName": "Total",
+      "shortDisplayName": "Total",
+      "over": {
+       "open": {
+        "line": "o3.5",
+        "odds": "+130"
+       },
+       "close": {
+        "line": "o3.5",
+        "odds": "+135"
+       }
+      },
+      "under": {
+       "open": {
+        "line": "u3.5",
+        "odds": "-180"
+       },
+       "close": {
+        "line": "u3.5",
+        "odds": "-175"
+       }
+      }
+     },
+     "pointSpread": {
+      "displayName": "Spread",
+      "shortDisplayName": "Spread",
+      "home": {
+       "open": {
+        "line": "-0.5",
+        "odds": "-120"
+       },
+       "close": {
+        "line": "-0.5",
+        "odds": "-110"
+       }
+      },
+      "away": {
+       "open": {
+        "line": "+0.5",
+        "odds": "-130"
+       },
+       "close": {
+        "line": "+0.5",
+        "odds": "-130"
+       }
+      }
+     },
+     "moneyline": {
+      "displayName": "Moneyline",
+      "shortDisplayName": "ML",
+      "home": {
+       "open": {
+        "odds": "-105"
+       },
+       "close": {
+        "odds": "+100"
+       }
+      },
+      "away": {
+       "open": {
+        "odds": "+250"
+       },
+       "close": {
+        "odds": "+240"
+       }
+      },
+      "draw": {
+       "open": {
+        "odds": "+275"
+       },
+       "close": {
+        "odds": "+280"
+       }
+      }
+     },
+     "details": "CHE +100"
     }
    ],
    "round": "2026-27-english-premier-league"
