@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-21T01:11:31+00:00",
+ "updated_utc": "2026-12-21T12:06:43+00:00",
  "matches": [
   {
    "id": "401879202",
@@ -10,7 +10,7 @@
    "referee": null,
    "odds": [
     {
-     "overUnder": 3.5,
+     "overUnder": 2.5,
      "provider": {
       "id": "100",
       "name": "DraftKings",
@@ -18,7 +18,7 @@
       "displayName": "DraftKings"
      },
      "drawOdds": {
-      "moneyLine": 290
+      "moneyLine": 275
      },
      "total": {
       "displayName": "Total",
@@ -29,8 +29,8 @@
         "odds": "+130"
        },
        "close": {
-        "line": "o3.5",
-        "odds": "+130"
+        "line": "o2.5",
+        "odds": "-175"
        }
       },
       "under": {
@@ -39,8 +39,8 @@
         "odds": "-180"
        },
        "close": {
-        "line": "u3.5",
-        "odds": "-160"
+        "line": "u2.5",
+        "odds": "+140"
        }
       }
      },
@@ -54,7 +54,7 @@
        },
        "close": {
         "line": "-0.5",
-        "odds": "+100"
+        "odds": "-105"
        }
       },
       "away": {
@@ -84,7 +84,7 @@
         "odds": "+250"
        },
        "close": {
-        "odds": "+230"
+        "odds": "+240"
        }
       },
       "draw": {
@@ -92,7 +92,7 @@
         "odds": "+275"
        },
        "close": {
-        "odds": "+290"
+        "odds": "+275"
        }
       }
      },
