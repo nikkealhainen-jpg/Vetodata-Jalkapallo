@@ -29064,5 +29064,204 @@
     true
    ]
   ]
+ },
+ "401879202": {
+  "id": "401879202",
+  "comp": "PL",
+  "date": "2026-12-21",
+  "home": "Chelsea",
+  "away": "Aston Villa",
+  "hg": 0,
+  "ag": 2,
+  "round": "2026-27-english-premier-league",
+  "src": "espn",
+  "v": 3,
+  "fouls_h": 12,
+  "corners_h": 8,
+  "shots_h": 19,
+  "sot_h": 5,
+  "poss_h": 68.1,
+  "yellow_h": 2,
+  "red_h": 0,
+  "offsides_h": 5,
+  "saves_h": 1,
+  "fouls_a": 24,
+  "corners_a": 0,
+  "shots_a": 8,
+  "sot_a": 3,
+  "poss_a": 31.9,
+  "yellow_a": 3,
+  "red_a": 1,
+  "offsides_a": 0,
+  "saves_a": 5,
+  "cards": 7,
+  "card_events": [
+   [
+    "John McGinn",
+    "away",
+    "yellow",
+    "21'"
+   ],
+   [
+    "Levi Colwill",
+    "home",
+    "yellow",
+    "36'"
+   ],
+   [
+    "Zion Suzuki",
+    "away",
+    "yellow",
+    "36'"
+   ],
+   [
+    "João Gomes",
+    "away",
+    "yellow",
+    "42'"
+   ],
+   [
+    "João Gomes",
+    "away",
+    "red",
+    "55'"
+   ],
+   [
+    "Alysson",
+    "away",
+    "yellow",
+    "68'"
+   ],
+   [
+    "Valentín Barco",
+    "home",
+    "yellow",
+    "90'+7'"
+   ]
+  ],
+  "cards_src": "events",
+  "referee": null,
+  "shooters": [
+   [
+    "Estêvão",
+    "home",
+    5.0,
+    1.0,
+    "AM-R",
+    true
+   ],
+   [
+    "Morgan Rogers",
+    "home",
+    3.0,
+    2.0,
+    "AM",
+    true
+   ],
+   [
+    "Cole Palmer",
+    "home",
+    3.0,
+    1.0,
+    "SUB",
+    false
+   ],
+   [
+    "Alysson",
+    "away",
+    3.0,
+    2.0,
+    "AM-R",
+    true
+   ],
+   [
+    "Pedro Neto",
+    "home",
+    2.0,
+    0.0,
+    "AM-L",
+    true
+   ],
+   [
+    "Nicolas Jackson",
+    "away",
+    2.0,
+    0.0,
+    "F",
+    true
+   ],
+   [
+    "Levi Colwill",
+    "home",
+    1.0,
+    0.0,
+    "CD-L",
+    true
+   ],
+   [
+    "Pep Chavarría",
+    "home",
+    1.0,
+    0.0,
+    "LB",
+    true
+   ],
+   [
+    "Malo Gusto",
+    "home",
+    1.0,
+    0.0,
+    "RB",
+    true
+   ],
+   [
+    "Danny Welbeck",
+    "home",
+    1.0,
+    1.0,
+    "F",
+    true
+   ],
+   [
+    "João Pedro",
+    "home",
+    1.0,
+    0.0,
+    "SUB",
+    false
+   ],
+   [
+    "Valentín Barco",
+    "home",
+    1.0,
+    0.0,
+    "SUB",
+    false
+   ],
+   [
+    "Ian Maatsen",
+    "away",
+    1.0,
+    1.0,
+    "LB",
+    true
+   ],
+   [
+    "John McGinn",
+    "away",
+    1.0,
+    0.0,
+    "AM",
+    true
+   ],
+   [
+    "Johan Manzambi",
+    "away",
+    1.0,
+    0.0,
+    "AM-L",
+    true
+   ]
+  ]
  }
 }
