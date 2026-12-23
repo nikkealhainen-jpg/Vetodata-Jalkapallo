@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-23T02:12:28+00:00",
+ "updated_utc": "2026-12-23T11:41:35+00:00",
  "matches": [
   {
    "id": "401878737",
@@ -414,7 +414,7 @@
       "priority": 1
      },
      "drawOdds": {
-      "moneyLine": 255
+      "moneyLine": 250
      },
      "total": {
       "displayName": "Total",
@@ -450,7 +450,7 @@
        },
        "close": {
         "line": "-0.5",
-        "odds": "+105"
+        "odds": "+110"
        }
       },
       "away": {
@@ -460,7 +460,7 @@
        },
        "close": {
         "line": "+0.5",
-        "odds": "-155"
+        "odds": "-160"
        }
       }
      },
@@ -472,7 +472,7 @@
         "odds": "+110"
        },
        "close": {
-        "odds": "+120"
+        "odds": "+125"
        }
       },
       "away": {
@@ -480,7 +480,7 @@
         "odds": "+235"
        },
        "close": {
-        "odds": "+210"
+        "odds": "+205"
        }
       },
       "draw": {
@@ -488,11 +488,11 @@
         "odds": "+245"
        },
        "close": {
-        "odds": "+255"
+        "odds": "+250"
        }
       }
      },
-     "details": "TOT +120"
+     "details": "TOT +125"
     }
    ],
    "round": "2026-27-english-premier-league"
@@ -634,7 +634,7 @@
        },
        "close": {
         "line": "u3.5",
-        "odds": "-165"
+        "odds": "-160"
        }
       }
      },
