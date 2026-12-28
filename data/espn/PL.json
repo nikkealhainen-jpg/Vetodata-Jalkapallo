@@ -30502,5 +30502,488 @@
     true
    ]
   ]
+ },
+ "401878735": {
+  "id": "401878735",
+  "comp": "PL",
+  "date": "2026-12-27",
+  "home": "Crystal Palace",
+  "away": "Arsenal",
+  "hg": 1,
+  "ag": 1,
+  "round": "2026-27-english-premier-league",
+  "src": "espn",
+  "v": 3,
+  "fouls_h": 14,
+  "corners_h": 1,
+  "shots_h": 6,
+  "sot_h": 1,
+  "poss_h": 33.5,
+  "yellow_h": 2,
+  "red_h": 0,
+  "offsides_h": 3,
+  "saves_h": 6,
+  "fouls_a": 13,
+  "corners_a": 9,
+  "shots_a": 9,
+  "sot_a": 7,
+  "poss_a": 66.5,
+  "yellow_a": 3,
+  "red_a": 0,
+  "offsides_a": 2,
+  "saves_a": 0,
+  "cards": 5,
+  "card_events": [
+   [
+    "Chris Richards",
+    "home",
+    "yellow",
+    "9'"
+   ],
+   [
+    "Darío Osorio",
+    "home",
+    "yellow",
+    "48'"
+   ],
+   [
+    "Ben White",
+    "away",
+    "yellow",
+    "48'"
+   ],
+   [
+    "Riccardo Calafiori",
+    "away",
+    "yellow",
+    "50'"
+   ],
+   [
+    "Max Dowman",
+    "away",
+    "yellow",
+    "54'"
+   ]
+  ],
+  "cards_src": "events",
+  "referee": null,
+  "shooters": [
+   [
+    "Kai Havertz",
+    "away",
+    3.0,
+    3.0,
+    "F",
+    true
+   ],
+   [
+    "Eddie Nketiah",
+    "home",
+    2.0,
+    0.0,
+    "F",
+    true
+   ],
+   [
+    "Max Dowman",
+    "away",
+    2.0,
+    1.0,
+    "RF",
+    true
+   ],
+   [
+    "Axel Disasi",
+    "home",
+    1.0,
+    1.0,
+    "CD",
+    true
+   ],
+   [
+    "Daichi Kamada",
+    "home",
+    1.0,
+    0.0,
+    "CM-L",
+    true
+   ],
+   [
+    "Yéremy Pino",
+    "home",
+    1.0,
+    0.0,
+    "CF-L",
+    true
+   ],
+   [
+    "Darío Osorio",
+    "home",
+    1.0,
+    0.0,
+    "CF-R",
+    true
+   ],
+   [
+    "Ben White",
+    "away",
+    1.0,
+    1.0,
+    "RB",
+    true
+   ],
+   [
+    "Declan Rice",
+    "away",
+    1.0,
+    1.0,
+    "CM",
+    true
+   ],
+   [
+    "Christos Tzolis",
+    "away",
+    1.0,
+    1.0,
+    "LF",
+    true
+   ],
+   [
+    "Noni Madueke",
+    "away",
+    1.0,
+    0.0,
+    "SUB",
+    false
+   ]
+  ]
+ },
+ "401878736": {
+  "id": "401878736",
+  "comp": "PL",
+  "date": "2026-12-27",
+  "home": "Coventry City",
+  "away": "Chelsea",
+  "hg": 1,
+  "ag": 3,
+  "round": "2026-27-english-premier-league",
+  "src": "espn",
+  "v": 3,
+  "fouls_h": 15,
+  "corners_h": 5,
+  "shots_h": 11,
+  "sot_h": 4,
+  "poss_h": 28.1,
+  "yellow_h": 2,
+  "red_h": 0,
+  "offsides_h": 2,
+  "saves_h": 1,
+  "fouls_a": 11,
+  "corners_a": 1,
+  "shots_a": 13,
+  "sot_a": 4,
+  "poss_a": 71.9,
+  "yellow_a": 3,
+  "red_a": 0,
+  "offsides_a": 0,
+  "saves_a": 4,
+  "cards": 5,
+  "card_events": [
+   [
+    "Malo Gusto",
+    "away",
+    "yellow",
+    "50'"
+   ],
+   [
+    "Maxence Lacroix",
+    "away",
+    "yellow",
+    "81'"
+   ],
+   [
+    "Gustavo Hamer",
+    "home",
+    "yellow",
+    "82'"
+   ],
+   [
+    "Romeo Lavia",
+    "away",
+    "yellow",
+    "90'+1'"
+   ],
+   [
+    "Caleb Yirenkyi",
+    "home",
+    "yellow",
+    "90'+7'"
+   ]
+  ],
+  "cards_src": "events",
+  "referee": null,
+  "shooters": [
+   [
+    "João Pedro",
+    "away",
+    4.0,
+    3.0,
+    "F",
+    true
+   ],
+   [
+    "Pedro Neto",
+    "away",
+    4.0,
+    0.0,
+    "AM-L",
+    true
+   ],
+   [
+    "Aurèle Amenda",
+    "home",
+    3.0,
+    1.0,
+    "CD-R",
+    true
+   ],
+   [
+    "Victor Torp",
+    "home",
+    3.0,
+    0.0,
+    "CM-R",
+    true
+   ],
+   [
+    "Cole Palmer",
+    "away",
+    3.0,
+    0.0,
+    "AM-R",
+    true
+   ],
+   [
+    "Bobby Thomas",
+    "home",
+    1.0,
+    0.0,
+    "CD",
+    true
+   ],
+   [
+    "Ethan Pinnock",
+    "home",
+    1.0,
+    1.0,
+    "CD-L",
+    true
+   ],
+   [
+    "Gustavo Hamer",
+    "home",
+    1.0,
+    0.0,
+    "CM-L",
+    true
+   ],
+   [
+    "Yann Gboho",
+    "home",
+    1.0,
+    1.0,
+    "CF-L",
+    true
+   ],
+   [
+    "Ephron Mason-Clark",
+    "home",
+    1.0,
+    1.0,
+    "SUB",
+    false
+   ],
+   [
+    "Morgan Rogers",
+    "away",
+    1.0,
+    0.0,
+    "AM",
+    true
+   ],
+   [
+    "Danny Welbeck",
+    "away",
+    1.0,
+    1.0,
+    "SUB",
+    false
+   ]
+  ]
+ },
+ "401879195": {
+  "id": "401879195",
+  "comp": "PL",
+  "date": "2026-12-27",
+  "home": "Manchester United",
+  "away": "Nottingham Forest",
+  "hg": 2,
+  "ag": 0,
+  "round": "2026-27-english-premier-league",
+  "src": "espn",
+  "v": 3,
+  "fouls_h": 9,
+  "corners_h": 7,
+  "shots_h": 16,
+  "sot_h": 3,
+  "poss_h": 55.1,
+  "yellow_h": 2,
+  "red_h": 0,
+  "offsides_h": 3,
+  "saves_h": 3,
+  "fouls_a": 14,
+  "corners_a": 2,
+  "shots_a": 13,
+  "sot_a": 4,
+  "poss_a": 44.9,
+  "yellow_a": 2,
+  "red_a": 0,
+  "offsides_a": 1,
+  "saves_a": 2,
+  "cards": 4,
+  "card_events": [
+   [
+    "Bruno Fernandes",
+    "home",
+    "yellow",
+    "28'"
+   ],
+   [
+    "Liam Delap",
+    "away",
+    "yellow",
+    "49'"
+   ],
+   [
+    "Harry Maguire",
+    "home",
+    "yellow",
+    "54'"
+   ],
+   [
+    "Ousmane Diomande",
+    "away",
+    "yellow",
+    "54'"
+   ]
+  ],
+  "cards_src": "events",
+  "referee": null,
+  "shooters": [
+   [
+    "Morgan Gibbs-White",
+    "away",
+    5.0,
+    1.0,
+    "CF-L",
+    true
+   ],
+   [
+    "Bruno Fernandes",
+    "home",
+    3.0,
+    0.0,
+    "AM",
+    true
+   ],
+   [
+    "Mason Mount",
+    "home",
+    3.0,
+    0.0,
+    "AM-L",
+    true
+   ],
+   [
+    "Liam Delap",
+    "away",
+    3.0,
+    1.0,
+    "F",
+    true
+   ],
+   [
+    "Harry Maguire",
+    "home",
+    2.0,
+    0.0,
+    "CD-R",
+    true
+   ],
+   [
+    "Noussair Mazraoui",
+    "home",
+    2.0,
+    0.0,
+    "RB",
+    true
+   ],
+   [
+    "Youri Tielemans",
+    "home",
+    2.0,
+    1.0,
+    "RM",
+    true
+   ],
+   [
+    "Marcus Rashford",
+    "home",
+    2.0,
+    2.0,
+    "F",
+    true
+   ],
+   [
+    "Diogo Dalot",
+    "home",
+    2.0,
+    0.0,
+    "SUB",
+    false
+   ],
+   [
+    "Murillo",
+    "away",
+    2.0,
+    0.0,
+    "CD-L",
+    true
+   ],
+   [
+    "Ibrahim Sangaré",
+    "away",
+    1.0,
+    1.0,
+    "CM-R",
+    true
+   ],
+   [
+    "Luca Netz",
+    "away",
+    1.0,
+    0.0,
+    "LM",
+    true
+   ],
+   [
+    "Dan Ndoye",
+    "away",
+    1.0,
+    1.0,
+    "CF-R",
+    true
+   ]
+  ]
  }
 }
