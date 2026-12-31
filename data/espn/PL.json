@@ -31494,5 +31494,1262 @@
     false
    ]
   ]
+ },
+ "401878730": {
+  "id": "401878730",
+  "comp": "PL",
+  "date": "2026-12-30",
+  "home": "Coventry City",
+  "away": "Brentford",
+  "hg": 1,
+  "ag": 3,
+  "round": "2026-27-english-premier-league",
+  "src": "espn",
+  "v": 3,
+  "fouls_h": 11,
+  "corners_h": 2,
+  "shots_h": 14,
+  "sot_h": 5,
+  "poss_h": 29.2,
+  "yellow_h": 1,
+  "red_h": 1,
+  "offsides_h": 2,
+  "saves_h": 5,
+  "fouls_a": 9,
+  "corners_a": 9,
+  "shots_a": 17,
+  "sot_a": 8,
+  "poss_a": 70.8,
+  "yellow_a": 1,
+  "red_a": 0,
+  "offsides_a": 3,
+  "saves_a": 4,
+  "cards": 4,
+  "card_events": [
+   [
+    "Frank Onyeka",
+    "home",
+    "yellow",
+    "10'"
+   ],
+   [
+    "Frank Onyeka",
+    "home",
+    "red",
+    "66'"
+   ],
+   [
+    "Stephen Mfuni",
+    "home",
+    "yellow",
+    "76'"
+   ],
+   [
+    "Michael Kayode",
+    "away",
+    "yellow",
+    "83'"
+   ]
+  ],
+  "cards_src": "events",
+  "referee": null,
+  "shooters": [
+   [
+    "Jack Rudoni",
+    "home",
+    4.0,
+    2.0,
+    "AM",
+    true
+   ],
+   [
+    "Igor Thiago",
+    "away",
+    4.0,
+    2.0,
+    "F",
+    true
+   ],
+   [
+    "Brandon Thomas-Asante",
+    "home",
+    3.0,
+    1.0,
+    "F",
+    true
+   ],
+   [
+    "Yann Gboho",
+    "home",
+    3.0,
+    2.0,
+    "AM-L",
+    true
+   ],
+   [
+    "Kevin Schade",
+    "away",
+    3.0,
+    1.0,
+    "AM-L",
+    true
+   ],
+   [
+    "Jaidon Anthony",
+    "away",
+    3.0,
+    2.0,
+    "AM-R",
+    true
+   ],
+   [
+    "Sepp van den Berg",
+    "away",
+    2.0,
+    0.0,
+    "CD-L",
+    true
+   ],
+   [
+    "Keane Lewis-Potter",
+    "away",
+    2.0,
+    1.0,
+    "LB",
+    true
+   ],
+   [
+    "Stephen Mfuni",
+    "home",
+    1.0,
+    0.0,
+    "LB",
+    true
+   ],
+   [
+    "Frank Onyeka",
+    "home",
+    1.0,
+    0.0,
+    "RM",
+    true
+   ],
+   [
+    "Tatsuhiro Sakamoto",
+    "home",
+    1.0,
+    0.0,
+    "AM-R",
+    true
+   ],
+   [
+    "Gustavo Hamer",
+    "home",
+    1.0,
+    0.0,
+    "SUB",
+    false
+   ],
+   [
+    "Vitaly Janelt",
+    "away",
+    1.0,
+    1.0,
+    "LM",
+    true
+   ],
+   [
+    "Fábio Carvalho",
+    "away",
+    1.0,
+    1.0,
+    "SUB",
+    false
+   ],
+   [
+    "Dango Ouattara",
+    "away",
+    1.0,
+    0.0,
+    "SUB",
+    false
+   ]
+  ]
+ },
+ "401879187": {
+  "id": "401879187",
+  "comp": "PL",
+  "date": "2026-12-30",
+  "home": "Newcastle United",
+  "away": "Nottingham Forest",
+  "hg": 2,
+  "ag": 2,
+  "round": "2026-27-english-premier-league",
+  "src": "espn",
+  "v": 3,
+  "fouls_h": 9,
+  "corners_h": 10,
+  "shots_h": 12,
+  "sot_h": 7,
+  "poss_h": 50.3,
+  "yellow_h": 2,
+  "red_h": 1,
+  "offsides_h": 2,
+  "saves_h": 8,
+  "fouls_a": 8,
+  "corners_a": 9,
+  "shots_a": 22,
+  "sot_a": 10,
+  "poss_a": 49.7,
+  "yellow_a": 2,
+  "red_a": 0,
+  "offsides_a": 3,
+  "saves_a": 5,
+  "cards": 5,
+  "card_events": [
+   [
+    "Liam Delap",
+    "away",
+    "yellow",
+    "23'"
+   ],
+   [
+    "Malick Thiaw",
+    "home",
+    "yellow",
+    "39'"
+   ],
+   [
+    "Nikola Milenkovic",
+    "away",
+    "yellow",
+    "72'"
+   ],
+   [
+    "Dan Burn",
+    "home",
+    "red",
+    "90'+3'"
+   ],
+   [
+    "Joelinton",
+    "home",
+    "yellow",
+    "90'+3'"
+   ]
+  ],
+  "cards_src": "events",
+  "referee": null,
+  "shooters": [
+   [
+    "Neco Williams",
+    "away",
+    4.0,
+    1.0,
+    "RM",
+    true
+   ],
+   [
+    "Morgan Gibbs-White",
+    "away",
+    4.0,
+    2.0,
+    "CF-L",
+    true
+   ],
+   [
+    "Harvey Barnes",
+    "home",
+    3.0,
+    2.0,
+    "AM-L",
+    true
+   ],
+   [
+    "Murillo",
+    "away",
+    3.0,
+    1.0,
+    "CD-L",
+    true
+   ],
+   [
+    "Liam Delap",
+    "away",
+    3.0,
+    2.0,
+    "F",
+    true
+   ],
+   [
+    "Igor Jesus",
+    "away",
+    3.0,
+    2.0,
+    "SUB",
+    false
+   ],
+   [
+    "Lewis Hall",
+    "home",
+    2.0,
+    0.0,
+    "LB",
+    true
+   ],
+   [
+    "Joe Willock",
+    "home",
+    2.0,
+    1.0,
+    "AM",
+    true
+   ],
+   [
+    "Jacob Ramsey",
+    "home",
+    2.0,
+    1.0,
+    "LM",
+    true
+   ],
+   [
+    "Luca Netz",
+    "away",
+    2.0,
+    1.0,
+    "LM",
+    true
+   ],
+   [
+    "Nico González",
+    "home",
+    1.0,
+    1.0,
+    "RM",
+    true
+   ],
+   [
+    "Matias Fernandez-Pardo",
+    "home",
+    1.0,
+    1.0,
+    "F",
+    true
+   ],
+   [
+    "Jacob Murphy",
+    "home",
+    1.0,
+    1.0,
+    "AM-R",
+    true
+   ],
+   [
+    "Jair Cunha",
+    "away",
+    1.0,
+    0.0,
+    "CD-R",
+    true
+   ],
+   [
+    "James McAtee",
+    "away",
+    1.0,
+    0.0,
+    "CM-R",
+    true
+   ],
+   [
+    "Ryan Yates",
+    "away",
+    1.0,
+    1.0,
+    "SUB",
+    false
+   ]
+  ]
+ },
+ "401879188": {
+  "id": "401879188",
+  "comp": "PL",
+  "date": "2026-12-30",
+  "home": "Manchester United",
+  "away": "Sunderland",
+  "hg": 2,
+  "ag": 0,
+  "round": "2026-27-english-premier-league",
+  "src": "espn",
+  "v": 3,
+  "fouls_h": 16,
+  "corners_h": 1,
+  "shots_h": 9,
+  "sot_h": 4,
+  "poss_h": 58.9,
+  "yellow_h": 5,
+  "red_h": 0,
+  "offsides_h": 0,
+  "saves_h": 0,
+  "fouls_a": 14,
+  "corners_a": 5,
+  "shots_a": 6,
+  "sot_a": 0,
+  "poss_a": 41.1,
+  "yellow_a": 2,
+  "red_a": 0,
+  "offsides_a": 3,
+  "saves_a": 2,
+  "cards": 7,
+  "card_events": [
+   [
+    "Bryan Mbeumo",
+    "home",
+    "yellow",
+    "26'"
+   ],
+   [
+    "Jocelin Ta Bi",
+    "away",
+    "yellow",
+    "32'"
+   ],
+   [
+    "Luke Shaw",
+    "home",
+    "yellow",
+    "34'"
+   ],
+   [
+    "Andrey Santos",
+    "home",
+    "yellow",
+    "58'"
+   ],
+   [
+    "Luke O'Nien",
+    "away",
+    "yellow",
+    "64'"
+   ],
+   [
+    "Amad Diallo",
+    "home",
+    "yellow",
+    "67'"
+   ],
+   [
+    "Patrick Dorgu",
+    "home",
+    "yellow",
+    "83'"
+   ]
+  ],
+  "cards_src": "events",
+  "referee": null,
+  "shooters": [
+   [
+    "Bruno Fernandes",
+    "home",
+    4.0,
+    3.0,
+    "AM-L",
+    true
+   ],
+   [
+    "Marcus Rashford",
+    "home",
+    2.0,
+    1.0,
+    "F",
+    true
+   ],
+   [
+    "Noah Sadiki",
+    "away",
+    2.0,
+    0.0,
+    "CM-L",
+    true
+   ],
+   [
+    "Jocelin Ta Bi",
+    "away",
+    2.0,
+    0.0,
+    "CF-R",
+    true
+   ],
+   [
+    "Harry Maguire",
+    "home",
+    1.0,
+    0.0,
+    "CD-R",
+    true
+   ],
+   [
+    "Patrick Dorgu",
+    "home",
+    1.0,
+    0.0,
+    "LB",
+    true
+   ],
+   [
+    "Bryan Mbeumo",
+    "home",
+    1.0,
+    0.0,
+    "AM-R",
+    true
+   ],
+   [
+    "Luke O'Nien",
+    "away",
+    1.0,
+    0.0,
+    "CD-L",
+    true
+   ],
+   [
+    "Trai Hume",
+    "away",
+    1.0,
+    0.0,
+    "RM",
+    true
+   ]
+  ]
+ },
+ "401879189": {
+  "id": "401879189",
+  "comp": "PL",
+  "date": "2026-12-30",
+  "home": "Ipswich Town",
+  "away": "Chelsea",
+  "hg": 0,
+  "ag": 4,
+  "round": "2026-27-english-premier-league",
+  "src": "espn",
+  "v": 3,
+  "fouls_h": 10,
+  "corners_h": 1,
+  "shots_h": 4,
+  "sot_h": 1,
+  "poss_h": 34.3,
+  "yellow_h": 2,
+  "red_h": 0,
+  "offsides_h": 5,
+  "saves_h": 9,
+  "fouls_a": 8,
+  "corners_a": 8,
+  "shots_a": 22,
+  "sot_a": 13,
+  "poss_a": 65.7,
+  "yellow_a": 2,
+  "red_a": 0,
+  "offsides_a": 1,
+  "saves_a": 1,
+  "cards": 4,
+  "card_events": [
+   [
+    "Pep Chavarría",
+    "away",
+    "yellow",
+    "31'"
+   ],
+   [
+    "Moisés Caicedo",
+    "away",
+    "yellow",
+    "53'"
+   ],
+   [
+    "Fatawu Issahaku",
+    "home",
+    "yellow",
+    "82'"
+   ],
+   [
+    "Marcelino Núñez",
+    "home",
+    "yellow",
+    "90'"
+   ]
+  ],
+  "cards_src": "events",
+  "referee": null,
+  "shooters": [
+   [
+    "Chizaram Ezenwata",
+    "away",
+    4.0,
+    1.0,
+    "F",
+    true
+   ],
+   [
+    "Cole Palmer",
+    "away",
+    4.0,
+    1.0,
+    "AM-R",
+    true
+   ],
+   [
+    "Morgan Rogers",
+    "away",
+    3.0,
+    3.0,
+    "AM",
+    true
+   ],
+   [
+    "Pedro Neto",
+    "away",
+    3.0,
+    2.0,
+    "AM-L",
+    true
+   ],
+   [
+    "Julio Enciso",
+    "home",
+    2.0,
+    1.0,
+    "AM",
+    true
+   ],
+   [
+    "Romeo Lavia",
+    "away",
+    2.0,
+    1.0,
+    "LM",
+    true
+   ],
+   [
+    "Moisés Caicedo",
+    "away",
+    2.0,
+    2.0,
+    "RM",
+    true
+   ],
+   [
+    "Jack Clarke",
+    "home",
+    1.0,
+    0.0,
+    "AM-L",
+    true
+   ],
+   [
+    "Fatawu Issahaku",
+    "home",
+    1.0,
+    0.0,
+    "SUB",
+    false
+   ],
+   [
+    "Levi Colwill",
+    "away",
+    1.0,
+    0.0,
+    "CD-L",
+    true
+   ],
+   [
+    "Maxence Lacroix",
+    "away",
+    1.0,
+    1.0,
+    "CD-R",
+    true
+   ],
+   [
+    "Malo Gusto",
+    "away",
+    1.0,
+    1.0,
+    "RB",
+    true
+   ],
+   [
+    "João Pedro",
+    "away",
+    1.0,
+    1.0,
+    "SUB",
+    false
+   ]
+  ]
+ },
+ "401879191": {
+  "id": "401879191",
+  "comp": "PL",
+  "date": "2026-12-30",
+  "home": "Fulham",
+  "away": "Arsenal",
+  "hg": 1,
+  "ag": 2,
+  "round": "2026-27-english-premier-league",
+  "src": "espn",
+  "v": 3,
+  "fouls_h": 10,
+  "corners_h": 1,
+  "shots_h": 8,
+  "sot_h": 1,
+  "poss_h": 44.7,
+  "yellow_h": 1,
+  "red_h": 0,
+  "offsides_h": 0,
+  "saves_h": 5,
+  "fouls_a": 11,
+  "corners_a": 5,
+  "shots_a": 15,
+  "sot_a": 8,
+  "poss_a": 55.3,
+  "yellow_a": 1,
+  "red_a": 0,
+  "offsides_a": 1,
+  "saves_a": 0,
+  "cards": 2,
+  "card_events": [
+   [
+    "Antonee Robinson",
+    "home",
+    "yellow",
+    "83'"
+   ],
+   [
+    "Jurriën Timber",
+    "away",
+    "yellow",
+    "86'"
+   ]
+  ],
+  "cards_src": "events",
+  "referee": null,
+  "shooters": [
+   [
+    "Bruno Guimarães",
+    "away",
+    5.0,
+    1.0,
+    "LM",
+    true
+   ],
+   [
+    "Shea Charles",
+    "home",
+    3.0,
+    0.0,
+    "LM",
+    true
+   ],
+   [
+    "Rodrigo Muniz",
+    "home",
+    2.0,
+    0.0,
+    "F",
+    true
+   ],
+   [
+    "Gabriel Magalhães",
+    "away",
+    2.0,
+    2.0,
+    "CD-L",
+    true
+   ],
+   [
+    "Piero Hincapié",
+    "away",
+    2.0,
+    1.0,
+    "LB",
+    true
+   ],
+   [
+    "Martin Ødegaard",
+    "away",
+    2.0,
+    2.0,
+    "AM",
+    true
+   ],
+   [
+    "Christos Tzolis",
+    "away",
+    2.0,
+    1.0,
+    "AM-L",
+    true
+   ],
+   [
+    "Calvin Bassey",
+    "home",
+    1.0,
+    1.0,
+    "CD-L",
+    true
+   ],
+   [
+    "Tom Cairney",
+    "home",
+    1.0,
+    0.0,
+    "AM",
+    true
+   ],
+   [
+    "Timothy Castagne",
+    "home",
+    1.0,
+    0.0,
+    "AM-R",
+    true
+   ],
+   [
+    "Noni Madueke",
+    "away",
+    1.0,
+    1.0,
+    "AM-R",
+    true
+   ],
+   [
+    "Viktor Gyökeres",
+    "away",
+    1.0,
+    0.0,
+    "SUB",
+    false
+   ]
+  ]
+ },
+ "401879193": {
+  "id": "401879193",
+  "comp": "PL",
+  "date": "2026-12-30",
+  "home": "Crystal Palace",
+  "away": "AFC Bournemouth",
+  "hg": 0,
+  "ag": 2,
+  "round": "2026-27-english-premier-league",
+  "src": "espn",
+  "v": 3,
+  "fouls_h": 14,
+  "corners_h": 3,
+  "shots_h": 8,
+  "sot_h": 1,
+  "poss_h": 43.7,
+  "yellow_h": 4,
+  "red_h": 0,
+  "offsides_h": 2,
+  "saves_h": 4,
+  "fouls_a": 11,
+  "corners_a": 7,
+  "shots_a": 20,
+  "sot_a": 6,
+  "poss_a": 56.3,
+  "yellow_a": 2,
+  "red_a": 0,
+  "offsides_a": 1,
+  "saves_a": 1,
+  "cards": 6,
+  "card_events": [
+   [
+    "James Hill",
+    "away",
+    "yellow",
+    "5'"
+   ],
+   [
+    "Axel Disasi",
+    "home",
+    "yellow",
+    "13'"
+   ],
+   [
+    "Daichi Kamada",
+    "home",
+    "yellow",
+    "26'"
+   ],
+   [
+    "Ryan Christie",
+    "away",
+    "yellow",
+    "45'+4'"
+   ],
+   [
+    "Dean Henderson",
+    "home",
+    "yellow",
+    "90'+3'"
+   ],
+   [
+    "Chris Richards",
+    "home",
+    "yellow",
+    "90'+5'"
+   ]
+  ],
+  "cards_src": "events",
+  "referee": null,
+  "shooters": [
+   [
+    "Evanilson",
+    "away",
+    4.0,
+    0.0,
+    "F",
+    true
+   ],
+   [
+    "Rayan",
+    "away",
+    4.0,
+    3.0,
+    "AM-R",
+    true
+   ],
+   [
+    "Adam Wharton",
+    "home",
+    2.0,
+    0.0,
+    "CM-L",
+    true
+   ],
+   [
+    "Julio Soler",
+    "away",
+    2.0,
+    0.0,
+    "LB",
+    true
+   ],
+   [
+    "Junior Kroupi",
+    "away",
+    2.0,
+    0.0,
+    "AM",
+    true
+   ],
+   [
+    "Justin Kluivert",
+    "away",
+    2.0,
+    2.0,
+    "AM-L",
+    true
+   ],
+   [
+    "David Brooks",
+    "away",
+    2.0,
+    1.0,
+    "SUB",
+    false
+   ],
+   [
+    "Axel Disasi",
+    "home",
+    1.0,
+    0.0,
+    "CD",
+    true
+   ],
+   [
+    "Jørgen Strand Larsen",
+    "home",
+    1.0,
+    0.0,
+    "F",
+    true
+   ],
+   [
+    "Yéremy Pino",
+    "home",
+    1.0,
+    0.0,
+    "CF-L",
+    true
+   ],
+   [
+    "Zavier Gozo",
+    "home",
+    1.0,
+    0.0,
+    "SUB",
+    false
+   ],
+   [
+    "Eddie Nketiah",
+    "home",
+    1.0,
+    1.0,
+    "SUB",
+    false
+   ],
+   [
+    "Evann Guessand",
+    "home",
+    1.0,
+    0.0,
+    "SUB",
+    false
+   ],
+   [
+    "Lewis Cook",
+    "away",
+    1.0,
+    0.0,
+    "RB",
+    true
+   ],
+   [
+    "Ryan Christie",
+    "away",
+    1.0,
+    0.0,
+    "LM",
+    true
+   ],
+   [
+    "Tyler Adams",
+    "away",
+    1.0,
+    0.0,
+    "RM",
+    true
+   ],
+   [
+    "Marcus Tavernier",
+    "away",
+    1.0,
+    0.0,
+    "SUB",
+    false
+   ]
+  ]
+ },
+ "401879194": {
+  "id": "401879194",
+  "comp": "PL",
+  "date": "2026-12-30",
+  "home": "Aston Villa",
+  "away": "Liverpool",
+  "hg": 2,
+  "ag": 5,
+  "round": "2026-27-english-premier-league",
+  "src": "espn",
+  "v": 3,
+  "fouls_h": 9,
+  "corners_h": 9,
+  "shots_h": 18,
+  "sot_h": 7,
+  "poss_h": 39.7,
+  "yellow_h": 2,
+  "red_h": 1,
+  "offsides_h": 1,
+  "saves_h": 5,
+  "fouls_a": 12,
+  "corners_a": 5,
+  "shots_a": 22,
+  "sot_a": 10,
+  "poss_a": 60.3,
+  "yellow_a": 2,
+  "red_a": 0,
+  "offsides_a": 5,
+  "saves_a": 6,
+  "cards": 5,
+  "card_events": [
+   [
+    "Tyrone Mings",
+    "home",
+    "red",
+    "40'"
+   ],
+   [
+    "Johan Manzambi",
+    "home",
+    "yellow",
+    "45'+5'"
+   ],
+   [
+    "Ronald Araujo",
+    "away",
+    "yellow",
+    "56'"
+   ],
+   [
+    "Alexis Mac Allister",
+    "away",
+    "yellow",
+    "71'"
+   ],
+   [
+    "Taylor Harwood-Bellis",
+    "home",
+    "yellow",
+    "85'"
+   ]
+  ],
+  "cards_src": "events",
+  "referee": null,
+  "shooters": [
+   [
+    "Taylor Harwood-Bellis",
+    "home",
+    5.0,
+    1.0,
+    "RB",
+    true
+   ],
+   [
+    "Ibrahim Mbaye",
+    "home",
+    4.0,
+    3.0,
+    "AM-L",
+    true
+   ],
+   [
+    "Alexander Isak",
+    "away",
+    4.0,
+    2.0,
+    "F",
+    true
+   ],
+   [
+    "Bradley Barcola",
+    "away",
+    4.0,
+    1.0,
+    "AM-L",
+    true
+   ],
+   [
+    "Nicolas Jackson",
+    "home",
+    3.0,
+    1.0,
+    "F",
+    true
+   ],
+   [
+    "Florian Wirtz",
+    "away",
+    3.0,
+    2.0,
+    "AM",
+    true
+   ],
+   [
+    "Alexis Mac Allister",
+    "away",
+    3.0,
+    1.0,
+    "LM",
+    true
+   ],
+   [
+    "Matty Cash",
+    "home",
+    2.0,
+    0.0,
+    "AM-R",
+    true
+   ],
+   [
+    "Jeremie Frimpong",
+    "away",
+    2.0,
+    0.0,
+    "AM-R",
+    true
+   ],
+   [
+    "Lewis Koumas",
+    "away",
+    2.0,
+    2.0,
+    "SUB",
+    false
+   ],
+   [
+    "Pau Torres",
+    "home",
+    1.0,
+    1.0,
+    "CD-L",
+    true
+   ],
+   [
+    "Ian Maatsen",
+    "home",
+    1.0,
+    0.0,
+    "LB",
+    true
+   ],
+   [
+    "Johan Manzambi",
+    "home",
+    1.0,
+    0.0,
+    "AM",
+    true
+   ],
+   [
+    "John McGinn",
+    "home",
+    1.0,
+    1.0,
+    "RM",
+    true
+   ],
+   [
+    "Dominik Szoboszlai",
+    "away",
+    1.0,
+    0.0,
+    "RB",
+    true
+   ],
+   [
+    "Trey Nyoni",
+    "away",
+    1.0,
+    1.0,
+    "RM",
+    true
+   ],
+   [
+    "Rio Ngumoha",
+    "away",
+    1.0,
+    0.0,
+    "SUB",
+    false
+   ],
+   [
+    "Federico Chiesa",
+    "away",
+    1.0,
+    1.0,
+    "SUB",
+    false
+   ]
+  ]
  }
 }
